@@ -1,13 +1,13 @@
 metric,value,unit,change,note
 10-year Treasury yield,4.85,%,-6 bp,as of 2026-11-25
-30-year Treasury yield,5.23,%,-6 bp,as of 2026-11-25
-13-week T-bill yield,4.15,%,-1 bp,as of 2026-11-25
-VIX,28.29,,+7.32%,as of 2026-11-25
-Brent crude,91.14,$/bbl,-3.67%,as of 2026-11-26
-WTI crude,84.35,$/bbl,+0.80%,as of 2026-11-26
-Gold (front month),3613.0,$/oz,+2.18%,as of 2026-11-26
-Bitcoin,60927.81,$,+1.98%,as of 2026-11-25
-Dollar index (DXY),103.8,,+0.13%,as of 2026-11-26
+30-year Treasury yield,5.24,%,-6 bp,as of 2026-11-25
+13-week T-bill yield,4.16,%,-1 bp,as of 2026-11-25
+VIX,26.8,,-5.27%,as of 2026-11-26
+Brent crude,92.21,$/bbl,-2.54%,as of 2026-11-27
+WTI crude,85.76,$/bbl,+2.49%,as of 2026-11-27
+Gold (front month),3661.6,$/oz,+3.56%,as of 2026-11-27
+Bitcoin,61443.74,$,+1.76%,as of 2026-11-26
+Dollar index (DXY),103.72,,+0.05%,as of 2026-11-27
 S&P 500 distance from record,-8.14,%,,"52-week closing high 7,818.93"
 Fed funds target (upper),4.00,%,,Hiked Sep 16 to 3.75-4.00%
 Odds of hold at Oct 27-28 FOMC,88,%,,Kalshi; hike odds 11%
