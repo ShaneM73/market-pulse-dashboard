@@ -1,31 +1,31 @@
 ticker,name,sector,cap_b,price,chg_pct,hq_city,hq_state,hq_country
-AAPL,Apple Inc.,Technology,5189.14,355.58,0.43,Cupertino,California,US
-AMGN,Amgen Inc.,Health Care,253.69,469.24,-0.99,Thousand Oaks,California,US
-AMZN,"Amazon.com, Inc.",Consumer Discretionary,2636.49,244.43,-3.12,Seattle,Washington,US
-AXP,American Express Company,Financials,210.96,312.39,1.22,New York City,New York,US
-BA,The Boeing Company,Industrials,130.04,164.53,0.57,Arlington,Virginia,US
-CAT,Caterpillar Inc.,Industrials,249.92,543.69,0.57,Irving,Texas,US
-CRM,"Salesforce, Inc.",Technology,162.3,197.21,2.04,San Francisco,California,US
-CSCO,"Cisco Systems, Inc.",Technology,371.39,94.2,0.22,San Jose,California,US
-CVX,Chevron Corporation,Energy,413.8,210.95,1.06,Houston,Texas,US
-DIS,The Walt Disney Company,Communication Services,216.88,125.6,2.52,Burbank,California,US
-GOOGL,Alphabet Inc.,Communication Services,3336.66,273.1,-2.13,Mountain View,California,US
-GS,"The Goldman Sachs Group, Inc.",Financials,242.53,801.03,-0.62,New York City,New York,US
-HD,"The Home Depot, Inc.",Consumer Discretionary,360.42,361.26,2.14,Atlanta,Georgia,US
-HON,Honeywell International Inc.,Industrials,71.35,225.1,0.12,Charlotte,North Carolina,US
-IBM,International Business Machines Corporation,Technology,229.38,243.47,3.33,Armonk,New York,US
-JNJ,Johnson & Johnson,Health Care,660.16,273.94,-0.91,New Brunswick,New Jersey,US
-JPM,JPMorgan Chase & Co.,Financials,841.13,316.74,-0.11,New York City,New York,US
-KO,The Coca-Cola Company,Consumer Staples,419.89,97.59,-0.03,Atlanta,Georgia,US
-MCD,McDonald's Corporation,Consumer Discretionary,200.62,283.5,1.0,Chicago,Illinois,US
-MMM,3M Company,Industrials,98.09,189.83,1.44,Saint Paul,Minnesota,US
-MRK,"Merck & Co., Inc.",Health Care,346.12,140.29,-0.9,Kenilworth,New Jersey,US
-MSFT,Microsoft Corporation,Technology,3640.35,489.93,-1.25,Redmond,Washington,US
-NKE,"NIKE, Inc.",Consumer Discretionary,54.45,36.66,2.55,Washington County,Oregon,US
-NVDA,NVIDIA Corporation,Technology,3605.21,149.3,-3.91,Santa Clara,California,US
-PG,The Procter & Gamble Company,Consumer Staples,402.36,173.23,0.44,Cincinnati,Ohio,US
-SHW,The Sherwin-Williams Company,Materials,87.12,361.02,2.4,Cleveland,Ohio,US
-TRV,"The Travelers Companies, Inc.",Financials,83.38,406.86,1.49,New York City,New York,US
-UNH,UnitedHealth Group Incorporated,Health Care,310.74,346.19,1.26,Eden Prairie,Minnesota,US
-V,Visa Inc.,Financials,779.01,424.39,1.83,San Francisco,California,US
-WMT,Walmart Inc.,Consumer Staples,1046.78,131.94,-0.28,Bentonville,Arkansas,US
+AAPL,Apple Inc.,Technology,5232.34,358.54,0.83,Cupertino,California,US
+AMGN,Amgen Inc.,Health Care,256.3,474.08,1.03,Thousand Oaks,California,US
+AMZN,"Amazon.com, Inc.",Consumer Discretionary,2741.01,254.12,3.96,Seattle,Washington,US
+AXP,American Express Company,Financials,213.67,316.4,1.28,New York City,New York,US
+BA,The Boeing Company,Industrials,132.18,167.24,1.65,Arlington,Virginia,US
+CAT,Caterpillar Inc.,Industrials,258.22,561.74,3.32,Irving,Texas,US
+CRM,"Salesforce, Inc.",Technology,163.12,198.21,0.51,San Francisco,California,US
+CSCO,"Cisco Systems, Inc.",Technology,382.59,97.04,3.01,San Jose,California,US
+CVX,Chevron Corporation,Energy,416.74,212.45,0.71,Houston,Texas,US
+DIS,The Walt Disney Company,Communication Services,219.71,127.24,1.31,Burbank,California,US
+GOOGL,Alphabet Inc.,Communication Services,3359.38,274.96,0.68,Mountain View,California,US
+GS,"The Goldman Sachs Group, Inc.",Financials,246.11,812.87,1.48,New York City,New York,US
+HD,"The Home Depot, Inc.",Consumer Discretionary,361.31,362.15,0.25,Atlanta,Georgia,US
+HON,Honeywell International Inc.,Industrials,72.42,228.48,1.5,Charlotte,North Carolina,US
+IBM,International Business Machines Corporation,Technology,233.73,248.08,1.89,Armonk,New York,US
+JNJ,Johnson & Johnson,Health Care,663.95,275.51,0.57,New Brunswick,New Jersey,US
+JPM,JPMorgan Chase & Co.,Financials,857.65,322.96,1.96,New York City,New York,US
+KO,The Coca-Cola Company,Consumer Staples,419.07,97.4,-0.19,Atlanta,Georgia,US
+MCD,McDonald's Corporation,Consumer Discretionary,200.0,282.62,-0.31,Chicago,Illinois,US
+MMM,3M Company,Industrials,98.81,191.23,0.74,Saint Paul,Minnesota,US
+MRK,"Merck & Co., Inc.",Health Care,348.66,141.32,0.73,Kenilworth,New Jersey,US
+MSFT,Microsoft Corporation,Technology,3662.04,492.85,0.6,Redmond,Washington,US
+NKE,"NIKE, Inc.",Consumer Discretionary,55.43,37.32,1.8,Washington County,Oregon,US
+NVDA,NVIDIA Corporation,Technology,3633.94,150.49,0.8,Santa Clara,California,US
+PG,The Procter & Gamble Company,Consumer Staples,401.5,172.86,-0.21,Cincinnati,Ohio,US
+SHW,The Sherwin-Williams Company,Materials,87.66,363.24,0.61,Cleveland,Ohio,US
+TRV,"The Travelers Companies, Inc.",Financials,83.47,407.29,0.11,New York City,New York,US
+UNH,UnitedHealth Group Incorporated,Health Care,315.43,351.41,1.51,Eden Prairie,Minnesota,US
+V,Visa Inc.,Financials,788.5,429.56,1.22,San Francisco,California,US
+WMT,Walmart Inc.,Consumer Staples,1056.23,133.13,0.9,Bentonville,Arkansas,US
