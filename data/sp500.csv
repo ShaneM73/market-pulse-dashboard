@@ -207,7 +207,7 @@ HONA,Honeywell Aerospace Inc.,Industrials,54.6,172.26,3.27,Phoenix,Arizona,US
 HOOD,"Robinhood Markets, Inc.",Financials,65.81,73.2,-2.94,Menlo Park,California,US
 HPE,Hewlett Packard Enterprise Company,Technology,63.73,48.01,4.08,Houston,Texas,US
 HPQ,HP Inc.,Technology,28.44,31.54,-0.76,Palo Alto,California,US
-HST,"Host Hotels & Resorts, Inc.",Real Estate,17.82,25.66,0.25,Bethesda,Maryland,US
+HST,"Host Hotels & Resorts, Inc.",Real Estate,17.83,25.66,0.27,Bethesda,Maryland,US
 HSY,The Hershey Company,Consumer Staples,35.56,176.96,-0.56,Hershey,Pennsylvania,US
 HUBB,Hubbell Incorporated,Industrials,24.03,454.92,1.38,Shelton,Connecticut,US
 HUM,Humana Inc.,Health Care,51.84,431.75,-0.11,Louisville,Kentucky,US
@@ -215,7 +215,7 @@ HWM,Howmet Aerospace Inc.,Industrials,92.26,231.35,1.5,Pittsburgh,Pennsylvania,U
 IBKR,"Interactive Brokers Group, Inc.",Financials,34.95,77.15,0.7,Greenwich,Connecticut,US
 IBM,International Business Machines Corporation,Technology,258.78,274.67,8.71,Armonk,New York,US
 ICE,"Intercontinental Exchange, Inc.",Financials,99.18,176.66,-1.78,Atlanta,Georgia,US
-IDXX,"IDEXX Laboratories, Inc.",Health Care,56.09,712.04,-1.23,Westbrook,Maine,US
+IDXX,"IDEXX Laboratories, Inc.",Health Care,56.09,712.05,-1.23,Westbrook,Maine,US
 IEX,IDEX Corporation,Industrials,17.6,238.72,0.41,Northbrook,Illinois,US
 IFF,International Flavors & Fragrances Inc.,Materials,21.66,84.87,0.92,New York City,New York,US
 ILMN,"Illumina, Inc.",Health Care,32.87,217.69,1.0,San Diego,California,US
@@ -270,7 +270,7 @@ MAA,"Mid-America Apartment Communities, Inc.",Real Estate,13.97,117.4,0.33,Memph
 MAR,"Marriott International, Inc.",Consumer Discretionary,110.58,424.05,-0.73,Bethesda,Maryland,US
 MAS,Masco Corporation,Industrials,17.08,87.01,0.74,Livonia,Michigan,US
 MCD,McDonald's Corporation,Consumer Discretionary,198.85,281.0,0.86,Chicago,Illinois,US
-MCHP,Microchip Technology Incorporated,Technology,36.29,66.83,8.09,Chandler,Arizona,US
+MCHP,Microchip Technology Incorporated,Technology,36.29,66.84,8.1,Chandler,Arizona,US
 MCK,McKesson Corporation,Health Care,122.99,1054.86,-0.04,Irving,Texas,US
 MCO,Moody's Corporation,Financials,83.87,484.27,-0.75,New York City,New York,US
 MDLZ,"Mondelez International, Inc.",Consumer Staples,84.83,66.46,-0.75,Chicago,Illinois,US
@@ -372,7 +372,7 @@ SJM,The J. M. Smucker Company,Consumer Staples,14.16,132.58,0.52,Orrville,Ohio,U
 SLB,SLB N.V.,Energy,72.95,49.15,-1.52,Houston,Texas,US
 SMCI,"Super Micro Computer, Inc.",Technology,17.04,25.93,1.37,San Jose,California,US
 SNA,Snap-on Incorporated,Industrials,18.5,357.72,0.63,Kenosha,Wisconsin,US
-SNDK,Sandisk Corporation,Technology,14.81,101.12,7.12,Milpitas,California,US
+SNDK,Sandisk Corporation,Technology,13.82,94.39,,Milpitas,California,US
 SNPS,"Synopsys, Inc.",Technology,81.62,425.95,-0.33,Sunnyvale,California,US
 SO,The Southern Company,Utilities,110.61,96.15,0.27,Atlanta,Georgia,US
 SOLV,Solventum Corporation,Health Care,14.55,85.5,0.87,Saint Paul,Minnesota,US
