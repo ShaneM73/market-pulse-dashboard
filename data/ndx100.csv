@@ -43,7 +43,7 @@ GILD,"Gilead Sciences, Inc.",Health Care,213.03,171.8,-1.38,Foster City,Californ
 GOOGL,Alphabet Inc.,Communication Services,3564.03,291.71,0.03,Mountain View,California,US
 HON,Honeywell International Inc.,Industrials,75.22,237.32,0.44,Charlotte,North Carolina,US
 HONA,Honeywell Aerospace Inc.,Industrials,54.6,172.26,3.27,Phoenix,Arizona,US
-IDXX,"IDEXX Laboratories, Inc.",Health Care,56.09,712.04,-1.23,Westbrook,Maine,US
+IDXX,"IDEXX Laboratories, Inc.",Health Care,56.09,712.05,-1.23,Westbrook,Maine,US
 INTC,Intel Corporation,Technology,331.35,63.06,4.23,Santa Clara,California,US
 INTU,Intuit Inc.,Technology,72.83,272.51,-1.45,Mountain View,California,US
 ISRG,"Intuitive Surgical, Inc.",Health Care,148.03,419.0,-0.35,Sunnyvale,California,US
@@ -53,7 +53,7 @@ LIN,Linde plc,Materials,243.46,528.14,0.95,Guildford,United Kingdom,non-US
 LITE,Lumentum Holdings Inc.,Technology,55.49,612.64,4.31,San Jose,California,US
 LRCX,Lam Research Corporation,Technology,263.97,210.94,5.94,Fremont,California,US
 MAR,"Marriott International, Inc.",Consumer Discretionary,110.58,424.05,-0.73,Bethesda,Maryland,US
-MCHP,Microchip Technology Incorporated,Technology,36.29,66.83,8.09,Chandler,Arizona,US
+MCHP,Microchip Technology Incorporated,Technology,36.29,66.84,8.1,Chandler,Arizona,US
 MDLZ,"Mondelez International, Inc.",Consumer Staples,84.83,66.46,-0.75,Chicago,Illinois,US
 MELI,MercadoLibre,Consumer Discretionary,75.87,1496.49,-1.81,Montevideo,Uruguay,non-US
 META,"Meta Platforms, Inc.",Communication Services,1601.34,627.51,-2.91,Menlo Park,California,US
@@ -84,7 +84,7 @@ ROP,"Roper Technologies, Inc.",Technology,48.02,485.5,-0.61,Sarasota,Florida,US
 ROST,"Ross Stores, Inc.",Consumer Discretionary,66.07,206.81,-0.39,Dublin,California,US
 SBUX,Starbucks Corporation,Consumer Discretionary,124.69,109.4,-0.55,Seattle,Washington,US
 SHOP,Shopify,Technology,181.31,140.92,-1.15,Ottawa,Canada,non-US
-SNDK,Sandisk Corporation,Technology,14.81,101.12,7.12,Milpitas,California,US
+SNDK,Sandisk Corporation,Technology,13.82,94.39,,Milpitas,California,US
 SNPS,"Synopsys, Inc.",Technology,81.62,425.95,-0.33,Sunnyvale,California,US
 SPCX,Space Exploration Technologies,Industrials,1881.1,138.74,-0.81,Starbase,Texas,US
 STX,Seagate Technology Holdings plc,Technology,132.28,581.69,0.75,Dublin,Ireland,non-US
