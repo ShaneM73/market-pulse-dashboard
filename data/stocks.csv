@@ -1,42 +1,42 @@
 ticker,name,sector,cap_b,cap_basis,chg_pct,note
-NVDA,Nvidia,Technology,3351.9,reported,-7.81,AI chip rebound; GTC Berlin keynote
-AAPL,Apple,Technology,5047.44,reported,-0.28,New all-time closing high
-MSFT,Microsoft,Technology,3343.65,reported,-3.66,Flat
-AMD,Advanced Micro Devices,Technology,736.47,reported,-8.01,AI chip rebound
-IBM,IBM,Technology,254.95,reported,-1.48,Beat on revenue and EPS
-DELL,Dell Technologies,Technology,225.82,reported,-5.59,Rode Super Micro outlook
-TXN,Texas Instruments,Technology,257.71,reported,-4.22,Chip rally
-PANW,Palo Alto Networks,Technology,381.69,reported,1.02,Security rally
-LRCX,Lam Research,Technology,245.9,reported,-6.85,Fell ~6% after hours despite beat
-SMCI,Super Micro Computer,Technology,16.12,reported,-5.4,Raised quarterly revenue outlook to $18.5-19.5B
-HPE,Hewlett Packard Enterprise,Technology,61.36,reported,-3.73,Rode Super Micro outlook
+NVDA,Nvidia,Technology,3160.17,reported,-5.72,AI chip rebound; GTC Berlin keynote
+AAPL,Apple,Technology,5099.83,reported,1.04,New all-time closing high
+MSFT,Microsoft,Technology,3407.33,reported,1.9,Flat
+AMD,Advanced Micro Devices,Technology,699.82,reported,-4.98,AI chip rebound
+IBM,IBM,Technology,252.57,reported,-0.93,Beat on revenue and EPS
+DELL,Dell Technologies,Technology,212.45,reported,-5.92,Rode Super Micro outlook
+TXN,Texas Instruments,Technology,250.52,reported,-2.79,Chip rally
+PANW,Palo Alto Networks,Technology,372.3,reported,-2.46,Security rally
+LRCX,Lam Research,Technology,238.29,reported,-3.09,Fell ~6% after hours despite beat
+SMCI,Super Micro Computer,Technology,15.16,reported,-5.91,Raised quarterly revenue outlook to $18.5-19.5B
+HPE,Hewlett Packard Enterprise,Technology,58.37,reported,-4.87,Rode Super Micro outlook
 ZS,Zscaler,Technology,80,tier,7.84,Nvidia OpenShell AI-agent security push
 OKTA,Okta,Technology,80,tier,7.54,Security rally
-FTNT,Fortinet,Technology,130.78,reported,8.31,Up despite double downgrade
-GOOGL,Alphabet,Communication Services,3486.81,reported,-2.17,About 17% below its high
-META,Meta Platforms,Communication Services,1596.72,reported,-0.29,Beat after hours; +3.3% late
-NFLX,Netflix,Communication Services,241.42,reported,-3.01,52-week low on weak Q4 profit outlook
-T,AT&T,Communication Services,156.92,reported,0.04,Starlink Mobile competition fears
-VZ,Verizon,Communication Services,201.3,reported,2.15,Telecom selloff
-TMUS,T-Mobile US,Communication Services,180.39,reported,-0.33,Telecom selloff
-AMZN,Amazon,Consumer Discretionary,2745.33,reported,-1.65,Flat
-TSLA,Tesla,Consumer Discretionary,1625.73,reported,-3.32,SpaceX merger talk; positive FCF after hours
-CMG,Chipotle,Consumer Discretionary,48.9,reported,0.13,TD Cowen downgrade
+FTNT,Fortinet,Technology,123.55,reported,-5.53,Up despite double downgrade
+GOOGL,Alphabet,Communication Services,3515.65,reported,0.83,About 17% below its high
+META,Meta Platforms,Communication Services,1660.27,reported,3.98,Beat after hours; +3.3% late
+NFLX,Netflix,Communication Services,245.59,reported,1.72,52-week low on weak Q4 profit outlook
+T,AT&T,Communication Services,157.47,reported,0.35,Starlink Mobile competition fears
+VZ,Verizon,Communication Services,202.42,reported,0.56,Telecom selloff
+TMUS,T-Mobile US,Communication Services,181.14,reported,0.42,Telecom selloff
+AMZN,Amazon,Consumer Discretionary,2753.31,reported,0.29,Flat
+TSLA,Tesla,Consumer Discretionary,1457.35,reported,-10.36,SpaceX merger talk; positive FCF after hours
+CMG,Chipotle,Consumer Discretionary,48.66,reported,-0.49,TD Cowen downgrade
 LVS,Las Vegas Sands,Consumer Discretionary,80,tier,-1.73,Q3 miss after hours
 WING,Wingstop,Consumer Discretionary,80,tier,-7.95,Revenue miss
 LAD,Lithia Motors,Consumer Discretionary,80,tier,-10.15,Fell despite EPS beat
-SPCX,SpaceX,Industrials,1789.85,reported,-4.85,First profit as public company; revenue +161% (Nasdaq-listed; not an S&P 500 member)
-CSX,CSX,Industrials,96.98,reported,-0.61,Rose ~4% after hours on EPS beat
-JPM,JPMorgan Chase,Financials,844.08,reported,-0.95,Flat
-GS,Goldman Sachs,Financials,248.12,reported,-2.74,Led the Dow
-COF,Capital One,Financials,108.64,reported,-1.32,EPS crushed estimates
-MCO,Moody's,Financials,85.13,reported,1.51,Earnings
-HOOD,Robinhood,Financials,62.09,reported,-5.66,Rosenblatt initiation at Buy
-COIN,Coinbase,Financials,24.09,reported,-6.22,OCC finalized stablecoin rules
-DHR,Danaher,Health Care,163.51,reported,1.85,EPS beat
-ABT,Abbott Laboratories,Health Care,179.63,reported,1.66,Cut 2026 sales growth outlook
-ISRG,Intuitive Surgical,Health Care,148.96,reported,0.63,Fell despite upgrade
-ELV,Elevance Health,Health Care,84.35,reported,0.38,Earnings
-DXCM,Dexcom,Health Care,27.37,reported,1.37,Laggard
-CRL,Charles River Labs,Health Care,17.35,reported,1.1,Leader
-NEE,NextEra Energy,Utilities,182.4,reported,0.0,Earnings
+SPCX,SpaceX,Industrials,1738.2,reported,-2.89,First profit as public company; revenue +161% (Nasdaq-listed; not an S&P 500 member)
+CSX,CSX,Industrials,95.73,reported,-1.3,Rose ~4% after hours on EPS beat
+JPM,JPMorgan Chase,Financials,835.93,reported,-0.97,Flat
+GS,Goldman Sachs,Financials,242.67,reported,-2.2,Led the Dow
+COF,Capital One,Financials,109.04,reported,0.37,EPS crushed estimates
+MCO,Moody's,Financials,86.06,reported,1.09,Earnings
+HOOD,Robinhood,Financials,62.12,reported,0.04,Rosenblatt initiation at Buy
+COIN,Coinbase,Financials,26.0,reported,7.92,OCC finalized stablecoin rules
+DHR,Danaher,Health Care,164.01,reported,0.3,EPS beat
+ABT,Abbott Laboratories,Health Care,184.23,reported,2.56,Cut 2026 sales growth outlook
+ISRG,Intuitive Surgical,Health Care,148.15,reported,-0.55,Fell despite upgrade
+ELV,Elevance Health,Health Care,83.35,reported,-1.19,Earnings
+DXCM,Dexcom,Health Care,28.77,reported,5.12,Laggard
+CRL,Charles River Labs,Health Care,16.42,reported,-5.36,Leader
+NEE,NextEra Energy,Utilities,181.54,reported,-0.47,Earnings
