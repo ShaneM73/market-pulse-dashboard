@@ -1,14 +1,14 @@
 metric,value,unit,change,note
-10-year Treasury yield,4.94,%,-7 bp,as of 2026-12-09
-30-year Treasury yield,5.31,%,-6 bp,as of 2026-12-09
-13-week T-bill yield,4.24,%,+0 bp,as of 2026-12-09
-VIX,21.38,,+3.14%,as of 2026-12-10
-Brent crude,90.25,$/bbl,+0.61%,as of 2026-12-10
-WTI crude,82.38,$/bbl,+0.45%,as of 2026-12-10
-Gold (front month),3792.2,$/oz,-0.25%,as of 2026-12-10
-Bitcoin,47807.81,$,-5.18%,as of 2026-12-09
-Dollar index (DXY),104.77,,+0.11%,as of 2026-12-10
-S&P 500 distance from record,-7.17,%,,"52-week closing high 7,818.93"
+10-year Treasury yield,4.93,%,-1 bp,as of 2026-12-10
+30-year Treasury yield,5.3,%,-1 bp,as of 2026-12-10
+13-week T-bill yield,4.24,%,+0 bp,as of 2026-12-10
+VIX,25.61,,-2.36%,as of 2026-12-11
+Brent crude,83.5,$/bbl,-7.41%,as of 2026-12-11
+WTI crude,77.35,$/bbl,-5.57%,as of 2026-12-11
+Gold (front month),3757.8,$/oz,+0.32%,as of 2026-12-11
+Bitcoin,46849.1,$,-0.06%,as of 2026-12-10
+Dollar index (DXY),105.14,,-0.50%,as of 2026-12-11
+S&P 500 distance from record,-9.88,%,,"52-week closing high 7,818.93"
 Fed funds target (upper),4.00,%,,Hiked Sep 16 to 3.75-4.00%
 Odds of hold at Oct 27-28 FOMC,88,%,,Kalshi; hike odds 11%
 Odds of 25 bp hike in December,75,%,,Market pricing (TradingView)
