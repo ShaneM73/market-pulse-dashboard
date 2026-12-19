@@ -1,464 +1,464 @@
 ticker,name,sector,cap_b,price,chg_pct,hq_city,hq_state,hq_country
-A,"Agilent Technologies, Inc.",Health Care,51.71,183.41,4.46,Santa Clara,California,US
-AAPL,Apple Inc.,Technology,4765.78,326.57,-0.34,Cupertino,California,US
-ABBV,AbbVie Inc.,Health Care,502.75,284.5,1.42,North Chicago,Illinois,US
-ABNB,"Airbnb, Inc.",Consumer Discretionary,107.43,182.21,1.16,San Francisco,California,US
-ABT,Abbott Laboratories,Health Care,181.33,104.79,1.3,North Chicago,Illinois,US
-ACGL,Arch Capital Group Ltd.,Financials,33.67,99.07,0.25,Hamilton,Bermuda,non-US
-ACN,Accenture plc,Technology,130.49,220.9,-3.02,Dublin,Ireland,non-US
-ADBE,Adobe Inc.,Technology,78.34,201.28,1.59,San Jose,California,US
-ADI,"Analog Devices, Inc.",Technology,164.38,339.24,4.97,Wilmington,Massachusetts,US
-ADM,Archer-Daniels-Midland Company,Consumer Staples,29.32,60.83,-0.34,Chicago,Illinois,US
-ADP,"Automatic Data Processing, Inc.",Industrials,120.82,304.89,1.39,Roseland,New Jersey,US
-ADSK,"Autodesk, Inc.",Technology,45.31,216.81,-0.03,San Francisco,California,US
-AEE,Ameren Corporation,Utilities,29.02,104.82,0.37,St. Louis,Missouri,US
-AEP,"American Electric Power Company, Inc.",Utilities,66.16,121.53,0.42,Columbus,Ohio,US
-AFL,Aflac Incorporated,Financials,56.34,112.38,0.77,Columbus,Georgia,US
-AIG,"American International Group, Inc.",Financials,38.33,73.29,0.63,New York City,New York,US
-AIZ,"Assurant, Inc.",Financials,14.61,296.36,0.25,Atlanta,Georgia,US
-AJG,Arthur J. Gallagher & Co.,Financials,70.53,275.15,-0.1,Rolling Meadows,Illinois,US
-AKAM,"Akamai Technologies, Inc.",Technology,15.86,110.35,1.3,Cambridge,Massachusetts,US
-ALL,The Allstate Corporation,Financials,61.92,244.88,-0.73,Northbrook,Illinois,US
-ALLE,Allegion plc,Industrials,15.27,179.61,0.46,Dublin,Ireland,non-US
-AMAT,"Applied Materials, Inc.",Technology,241.97,304.9,5.09,Santa Clara,California,US
-AMCR,Amcor plc,Materials,18.52,40.09,-1.21,Warmley,United Kingdom,non-US
-AMD,"Advanced Micro Devices, Inc.",Technology,741.88,454.45,9.3,Santa Clara,California,US
-AME,"AMETEK, Inc.",Industrials,52.92,230.85,2.76,Berwyn,Pennsylvania,US
-AMGN,Amgen Inc.,Health Care,252.43,466.91,0.61,Thousand Oaks,California,US
-AMP,"Ameriprise Financial, Inc.",Financials,40.22,455.33,0.02,Minneapolis,Minnesota,US
-AMT,American Tower Corporation,Real Estate,91.14,195.61,2.13,Boston,Massachusetts,US
-AMZN,"Amazon.com, Inc.",Consumer Discretionary,2699.7,250.29,-0.23,Seattle,Washington,US
-ANET,"Arista Networks, Inc.",Technology,257.43,204.11,7.16,Santa Clara,California,US
-AON,Aon plc,Financials,66.47,313.34,-0.25,London,United Kingdom,non-US
-APA,APA Corporation,Energy,12.94,38.05,0.0,Houston,Texas,US
-APD,"Air Products and Chemicals, Inc.",Materials,62.77,281.89,-0.52,Upper Macungie Township,Pennsylvania,US
-APH,Amphenol Corporation,Technology,181.52,73.61,4.57,Wallingford,Connecticut,US
-APO,"Apollo Global Management, Inc.",Financials,62.81,106.35,0.4,New York City,New York,US
-APP,AppLovin Corporation,Communication Services,149.99,448.21,3.62,Palo Alto,California,US
-ARES,Ares Management Corporation,Financials,40.43,122.41,-0.4,Los Angeles,California,US
-ATO,Atmos Energy Corporation,Utilities,27.19,160.9,-1.14,Dallas,Texas,US
-AVGO,Broadcom Inc.,Technology,1719.05,360.68,3.07,Palo Alto,California,US
-AVY,Avery Dennison Corporation,Materials,13.0,171.48,-0.78,Mentor,Ohio,US
-AWK,"American Water Works Company, Inc.",Utilities,30.4,152.97,-1.45,Camden,New Jersey,US
-AXON,"Axon Enterprise, Inc.",Industrials,31.79,391.28,-0.17,Scottsdale,Arizona,US
-AXP,American Express Company,Financials,195.21,289.07,-0.18,New York City,New York,US
-AZO,"AutoZone, Inc.",Consumer Discretionary,47.33,2927.02,-0.92,Memphis,Tennessee,US
-BA,The Boeing Company,Industrials,118.96,150.52,0.23,Arlington,Virginia,US
-BAC,Bank of America Corporation,Financials,309.99,44.78,1.29,Charlotte,North Carolina,US
-BALL,Ball Corporation,Materials,16.6,62.73,0.38,Broomfield,Colorado,US
-BAX,Baxter International Inc.,Health Care,13.19,25.51,-0.43,Deerfield,Illinois,US
-BBY,"Best Buy Co., Inc.",Consumer Discretionary,19.58,93.37,2.63,Richfield,Minnesota,US
-BDX,"Becton, Dickinson and Company",Health Care,56.55,207.59,1.78,Franklin Lakes,New Jersey,US
-BE,Bloom Energy Corporation,Industrials,56.55,192.02,7.78,San Jose,California,US
-BG,Bunge Global SA,Consumer Staples,16.59,86.35,0.08,Chesterfield,Missouri,US
-BIIB,Biogen Inc.,Health Care,44.16,298.86,1.51,Cambridge,Massachusetts,US
-BKNG,Booking Holdings Inc.,Consumer Discretionary,109.77,146.09,-0.29,Norwalk,Connecticut,US
-BKR,Baker Hughes Company,Energy,44.07,44.39,1.77,Houston,Texas,US
-BLK,"BlackRock, Inc.",Financials,175.6,1082.6,2.02,New York City,New York,US
-BMY,Bristol-Myers Squibb Company,Health Care,109.2,53.46,-0.07,New York City,New York,US
-BNY,The Bank of New York Mellon Corporation,Financials,91.09,135.38,1.9,New York City,New York,US
-BR,"Broadridge Financial Solutions, Inc.",Industrials,21.58,191.15,0.47,Lake Success,New York,US
-BRK.B,Berkshire Hathaway Inc.,Financials,1201.28,558.17,0.71,Omaha,Nebraska,US
-BRO,"Brown & Brown, Inc.",Financials,23.96,71.61,-1.13,Daytona Beach,Florida,US
-BSX,Boston Scientific Corporation,Health Care,66.25,45.71,0.13,Marlborough,Massachusetts,US
-BX,Blackstone Inc.,Financials,134.92,108.48,-0.23,New York City,New York,US
-C,Citigroup Inc.,Financials,174.56,105.46,1.12,New York City,New York,US
-CAH,"Cardinal Health, Inc.",Health Care,61.16,264.09,0.08,Dublin,Ohio,US
-CARR,Carrier Global Corporation,Industrials,40.47,49.09,-0.39,Palm Beach Gardens,Florida,US
-CASY,"Casey's General Stores, Inc.",Consumer Staples,27.66,748.49,-2.16,Ankeny,Iowa,US
-CAT,Caterpillar Inc.,Industrials,250.36,544.63,3.05,Irving,Texas,US
-CB,Chubb Limited,Financials,134.44,348.48,-0.18,Zurich,Switzerland,non-US
-CBOE,"Cboe Global Markets, Inc.",Financials,37.96,363.55,-2.73,Chicago,Illinois,US
-CBRE,"CBRE Group, Inc.",Real Estate,38.0,131.24,0.92,Dallas,Texas,US
-CCI,Crown Castle Inc.,Real Estate,37.34,87.78,2.2,Houston,Texas,US
-CCL,Carnival Corporation Ltd.,Consumer Discretionary,38.57,28.68,1.31,Miami,Florida,US
-CDNS,"Cadence Design Systems, Inc.",Technology,84.61,307.23,1.64,San Jose,California,US
-CDW,CDW Corporation,Technology,21.73,173.81,2.04,Vernon Hills,Illinois,US
-CEG,Constellation Energy Corporation,Utilities,89.29,252.0,4.01,Baltimore,Maryland,US
-CF,"CF Industries Holdings, Inc.",Materials,15.95,105.42,-0.58,Deerfield,Illinois,US
-CFG,"Citizens Financial Group, Inc.",Financials,22.48,53.37,1.16,Providence,Rhode Island,US
-CHD,"Church & Dwight Co., Inc.",Consumer Staples,26.09,109.97,0.3,Ewing,New Jersey,US
-CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,15.95,138.22,1.39,Eden Prairie,Minnesota,US
-CHTR,"Charter Communications, Inc.",Communication Services,28.18,172.35,-0.65,Stamford,Connecticut,US
-CI,The Cigna Group,Health Care,65.38,247.4,-0.85,Bloomfield,Connecticut,US
-CIEN,Ciena Corporation,Technology,39.62,279.42,13.68,Hanover,Maryland,US
-CINF,Cincinnati Financial Corporation,Financials,26.5,172.62,-0.54,Fairfield,Ohio,US
-CL,Colgate-Palmolive Company,Consumer Staples,75.14,94.25,-0.52,New York City,New York,US
-CMCSA,Comcast Corporation,Communication Services,90.81,25.59,-0.78,Philadelphia,Pennsylvania,US
-CME,CME Group Inc.,Financials,110.41,307.04,-1.91,Chicago,Illinois,US
-CMG,"Chipotle Mexican Grill, Inc.",Consumer Discretionary,44.87,35.46,-4.42,Newport Beach,California,US
-CMI,Cummins Inc.,Industrials,58.37,424.02,0.09,Columbus,Indiana,US
-CMS,CMS Energy Corporation,Utilities,21.3,67.89,-0.88,Jackson,Michigan,US
-CNC,Centene Corporation,Health Care,29.37,59.46,0.99,St. Louis,Missouri,US
-CNP,"CenterPoint Energy, Inc.",Utilities,25.52,38.74,-0.97,Houston,Texas,US
-COF,Capital One Financial Corporation,Financials,100.31,163.51,-0.27,Tysons Corner,Virginia,US
-COHR,Coherent Corp.,Technology,51.0,258.98,3.1,Saxonburg,Pennsylvania,US
-COIN,"Coinbase Global, Inc.",Financials,22.84,86.57,-4.13,New York City,New York,US
-COP,ConocoPhillips,Energy,148.41,123.54,0.41,Houston,Texas,US
-COR,"Cencora, Inc.",Health Care,66.68,349.42,-1.04,Conshohocken,Pennsylvania,US
-COST,Costco Wholesale Corporation,Consumer Staples,449.12,1013.51,0.17,Issaquah,Washington,US
-CPAY,"Corpay, Inc.",Financials,29.55,450.02,4.0,Atlanta,Georgia,US
-CPRT,"Copart, Inc.",Industrials,30.41,32.84,0.34,Dallas,Texas,US
-CRH,CRH plc,Materials,56.09,84.31,-0.26,Dublin,Ireland,non-US
-CRL,"Charles River Laboratories International, Inc.",Health Care,16.17,338.76,5.46,Wilmington,Massachusetts,US
-CRM,"Salesforce, Inc.",Technology,129.02,156.77,-2.69,San Francisco,California,US
-CRWD,"CrowdStrike Holdings, Inc.",Technology,241.27,235.13,1.46,Austin,Texas,US
-CSCO,"Cisco Systems, Inc.",Technology,473.7,120.15,1.44,San Jose,California,US
-CSGP,"CoStar Group, Inc.",Real Estate,12.09,29.84,-0.83,Washington,District of Columbia,US
-CSX,CSX Corporation,Industrials,86.72,46.82,-0.4,Jacksonville,Florida,US
-CTAS,Cintas Corporation,Industrials,86.4,217.59,0.49,Mason,Ohio,US
-CTSH,Cognizant Technology Solutions Corporation,Technology,25.99,57.7,-2.55,Teaneck,New Jersey,US
-CVNA,Carvana Co.,Consumer Discretionary,85.5,76.74,0.51,Tempe,Arizona,US
-CVS,CVS Health Corporation,Health Care,98.15,76.74,-1.45,Woonsocket,Rhode Island,US
-CVX,Chevron Corporation,Energy,378.21,192.81,0.73,Houston,Texas,US
-D,"Dominion Energy, Inc.",Utilities,55.77,63.41,0.91,Richmond,Virginia,US
-DAL,"Delta Air Lines, Inc.",Industrials,51.95,79.4,-1.21,Atlanta,Georgia,US
-DASH,"DoorDash, Inc.",Consumer Discretionary,71.95,166.06,-1.08,San Francisco,California,US
-DD,"DuPont de Nemours, Inc.",Industrials,20.12,148.95,0.11,Wilmington,Delaware,US
-DDOG,"Datadog, Inc.",Technology,66.9,186.3,-0.39,New York City,New York,US
-DE,Deere & Company,Industrials,162.86,604.01,-1.32,Moline,Illinois,US
-DELL,Dell Technologies Inc.,Technology,205.18,322.7,8.18,Round Rock,Texas,US
-DG,Dollar General Corporation,Consumer Staples,30.29,137.27,0.05,Goodlettsville,Tennessee,US
-DGX,Quest Diagnostics Incorporated,Health Care,29.64,268.56,2.18,Secaucus,New Jersey,US
-DHI,"D.R. Horton, Inc.",Consumer Discretionary,37.12,132.73,-1.32,Arlington,Texas,US
-DHR,Danaher Corporation,Health Care,162.56,231.24,4.2,Washington,District of Columbia,US
-DIS,The Walt Disney Company,Communication Services,217.98,126.24,-2.68,Burbank,California,US
-DLR,"Digital Realty Trust, Inc.",Real Estate,63.37,167.77,1.81,Austin,Texas,US
-DLTR,"Dollar Tree, Inc.",Consumer Staples,27.52,146.71,3.04,Chesapeake,Virginia,US
-DOC,"Healthpeak Properties, Inc.",Real Estate,13.89,19.77,-0.65,Denver,Colorado,US
-DOV,Dover Corporation,Industrials,25.86,192.07,1.79,Downers Grove,Illinois,US
-DOW,Dow Inc.,Materials,18.08,25.03,-0.24,Midland,Michigan,US
-DRI,"Darden Restaurants, Inc.",Consumer Discretionary,25.8,228.08,0.42,Orlando,Florida,US
-DTE,DTE Energy Company,Utilities,27.51,132.2,-0.29,Detroit,Michigan,US
-DUK,Duke Energy Corporation,Utilities,96.62,123.92,-1.17,Charlotte,North Carolina,US
-DVN,Devon Energy Corporation,Energy,45.34,39.43,-0.18,Oklahoma City,Oklahoma,US
-DXCM,"DexCom, Inc.",Health Care,29.39,77.87,1.45,San Diego,California,US
-EBAY,eBay Inc.,Consumer Discretionary,45.03,101.2,0.93,San Jose,California,US
-ECHO,EchoStar Corporation,Communication Services,27.58,94.83,0.2,Englewood,Colorado,US
-ECL,Ecolab Inc.,Materials,83.24,296.92,0.95,Saint Paul,Minnesota,US
-ED,"Consolidated Edison, Inc.",Utilities,41.98,113.53,-0.86,New York City,New York,US
-EFX,Equifax Inc.,Industrials,19.59,167.43,0.58,Atlanta,Georgia,US
-EG,"Everest Group, Ltd.",Financials,14.75,384.55,-0.61,Hamilton,Bermuda,non-US
-EIX,Edison International,Utilities,24.07,62.54,-1.25,Rosemead,California,US
-EL,The Estée Lauder Companies Inc.,Consumer Staples,38.17,105.5,-0.32,New York City,New York,US
-ELV,"Elevance Health, Inc.",Health Care,77.55,357.59,0.36,Indianapolis,Indiana,US
-EME,"EMCOR Group, Inc.",Industrials,28.81,653.24,2.36,Norwalk,Connecticut,US
-EMR,Emerson Electric Co.,Industrials,87.53,156.92,4.38,Ferguson,Missouri,US
-EOG,"EOG Resources, Inc.",Energy,70.42,134.25,-1.02,Houston,Texas,US
-EQIX,"Equinix, Inc.",Real Estate,102.06,1034.4,1.39,Redwood City,California,US
-EQT,EQT Corporation,Energy,28.44,45.47,-1.98,Pittsburgh,Pennsylvania,US
-ES,Eversource Energy,Utilities,25.8,68.5,0.2,Hartford,Connecticut,US
-ESS,"Essex Property Trust, Inc.",Real Estate,18.02,271.04,-0.47,San Mateo,California,US
-ETN,Eaton Corporation plc,Industrials,122.44,315.24,2.91,Dublin,Ireland,non-US
-ETR,Entergy Corporation,Utilities,48.29,101.07,1.05,New Orleans,Louisiana,US
-EVRG,"Evergy, Inc.",Utilities,18.59,80.64,0.12,Kansas City,Missouri,US
-EW,Edwards Lifesciences Corporation,Health Care,61.49,106.69,1.99,Irvine,California,US
-EXC,Exelon Corporation,Utilities,44.17,42.79,-0.02,Chicago,Illinois,US
-EXE,Expand Energy Corporation,Energy,18.57,80.2,-0.57,Oklahoma City,Oklahoma,US
-EXPD,"Expeditors International of Washington, Inc.",Industrials,25.54,196.49,1.51,Seattle,Washington,US
-EXPE,"Expedia Group, Inc.",Consumer Discretionary,27.59,229.88,0.45,Seattle,Washington,US
-EXR,Extra Space Storage Inc.,Real Estate,34.22,155.11,1.62,Salt Lake City,Utah,US
-F,Ford Motor Company,Consumer Discretionary,45.58,11.43,0.53,Dearborn,Michigan,US
-FANG,"Diamondback Energy, Inc.",Energy,45.53,162.59,-0.16,Midland,Texas,US
-FAST,Fastenal Company,Industrials,58.79,51.24,-0.16,Winona,Minnesota,US
-FCX,Freeport-McMoRan Inc.,Materials,69.09,48.11,0.67,Phoenix,Arizona,US
-FDX,FedEx Corporation,Industrials,69.15,292.2,0.86,Memphis,Tennessee,US
-FDXF,"FedEx Freight Holding Company, Inc.",Industrials,17.21,115.09,-0.83,Memphis,Tennessee,US
-FE,FirstEnergy Corp.,Utilities,25.56,44.18,0.55,Akron,Ohio,US
-FERG,Ferguson Enterprises Inc.,Industrials,45.57,235.57,-0.68,Newport News,Virginia,US
-FFIV,"F5, Inc.",Technology,24.74,436.95,6.4,Seattle,Washington,US
-FICO,Fair Isaac Corporation,Technology,14.21,658.01,7.88,Bozeman,Montana,US
-FIS,"Fidelity National Information Services, Inc.",Financials,11.85,22.98,-0.3,Jacksonville,Florida,US
-FISV,"Fiserv, Inc.",Financials,25.06,47.12,0.64,Brookfield,Wisconsin,US
-FITB,Fifth Third Bancorp,Financials,40.84,45.03,0.69,Cincinnati,Ohio,US
-FIX,"Comfort Systems USA, Inc.",Industrials,40.52,1152.99,4.42,Houston,Texas,US
-FLEX,Flex Ltd.,Technology,30.12,81.51,9.15,Austin,Texas,US
-FOXA,Fox Corporation,Communication Services,29.12,69.06,-0.38,New York City,New York,US
-FSLR,"First Solar, Inc.",Technology,15.11,140.54,1.7,Tempe,Arizona,US
-FTNT,"Fortinet, Inc.",Technology,127.76,174.13,1.47,Sunnyvale,California,US
-FTV,Fortive Corporation,Industrials,18.95,62.76,1.52,Everett,Washington,US
-GD,General Dynamics Corporation,Industrials,96.97,358.98,-1.28,Reston,Virginia,US
-GDDY,GoDaddy Inc.,Technology,12.87,101.61,1.25,Tempe,Arizona,US
-GE,GE Aerospace,Industrials,330.88,320.2,-2.72,Evendale,Ohio,US
-GEHC,GE HealthCare Technologies Inc.,Health Care,34.86,77.18,1.66,Chicago,Illinois,US
-GEN,Gen Digital Inc.,Technology,18.18,30.37,-0.88,Tempe,Arizona,US
-GEV,GE Vernova Inc.,Industrials,204.29,767.07,8.63,Cambridge,Massachusetts,US
-GILD,"Gilead Sciences, Inc.",Health Care,192.49,155.24,0.52,Foster City,California,US
-GIS,"General Mills, Inc.",Consumer Staples,16.19,30.29,-1.27,Golden Valley,Minnesota,US
-GL,Globe Life Inc.,Financials,10.82,140.77,-0.84,McKinney,Texas,US
-GLW,Corning Incorporated,Technology,90.96,105.59,6.48,Corning,New York,US
-GM,General Motors Company,Consumer Discretionary,69.63,82.55,2.05,Detroit,Michigan,US
-GNRC,Generac Holdings Inc.,Industrials,12.9,218.45,6.52,Waukesha,Wisconsin,US
-GOOGL,Alphabet Inc.,Communication Services,3249.91,266.0,1.31,Mountain View,California,US
-GPC,Genuine Parts Company,Consumer Discretionary,15.52,112.59,-0.93,Atlanta,Georgia,US
-GPN,Global Payments Inc.,Financials,22.5,85.04,-0.16,Atlanta,Georgia,US
-GRMN,Garmin Ltd.,Consumer Discretionary,52.69,273.21,0.8,Schaffhausen,Switzerland,non-US
-GS,"The Goldman Sachs Group, Inc.",Financials,240.08,792.94,2.48,New York City,New York,US
-GWW,"W.W. Grainger, Inc.",Industrials,65.64,1393.54,0.03,Lake Forest,Illinois,US
-HAL,Halliburton Company,Energy,23.06,27.68,2.63,Houston,Texas,US
-HAS,"Hasbro, Inc.",Consumer Discretionary,16.63,117.9,1.53,Pawtucket,Rhode Island,US
-HBAN,Huntington Bancshares Incorporated,Financials,25.94,12.84,1.66,Columbus,Ohio,US
-HCA,"HCA Healthcare, Inc.",Health Care,103.7,478.97,1.85,Nashville,Tennessee,US
-HD,"The Home Depot, Inc.",Consumer Discretionary,327.78,328.54,-0.54,Atlanta,Georgia,US
-HIG,"The Hartford Insurance Group, Inc.",Financials,33.3,122.95,-0.28,Hartford,Connecticut,US
-HLT,Hilton Worldwide Holdings Inc.,Consumer Discretionary,78.84,350.29,-0.38,Tysons Corner,Virginia,US
-HON,Honeywell International Inc.,Industrials,68.44,215.94,-0.62,Charlotte,North Carolina,US
-HONA,Honeywell Aerospace Inc.,Industrials,52.76,166.48,2.06,Phoenix,Arizona,US
-HOOD,"Robinhood Markets, Inc.",Financials,58.08,64.6,1.05,Menlo Park,California,US
-HPE,Hewlett Packard Enterprise Company,Technology,58.89,44.36,4.03,Houston,Texas,US
-HPQ,HP Inc.,Technology,25.57,28.36,3.73,Palo Alto,California,US
-HST,"Host Hotels & Resorts, Inc.",Real Estate,16.44,23.67,-1.46,Bethesda,Maryland,US
-HSY,The Hershey Company,Consumer Staples,33.61,167.28,-3.54,Hershey,Pennsylvania,US
-HUBB,Hubbell Incorporated,Industrials,22.21,420.43,2.07,Shelton,Connecticut,US
-HUM,Humana Inc.,Health Care,51.14,425.89,2.12,Louisville,Kentucky,US
-HWM,Howmet Aerospace Inc.,Industrials,93.69,234.94,-0.08,Pittsburgh,Pennsylvania,US
-IBKR,"Interactive Brokers Group, Inc.",Financials,34.5,76.15,1.34,Greenwich,Connecticut,US
-IBM,International Business Machines Corporation,Technology,252.28,267.77,0.8,Armonk,New York,US
-ICE,"Intercontinental Exchange, Inc.",Financials,97.46,173.59,-1.07,Atlanta,Georgia,US
-IDXX,"IDEXX Laboratories, Inc.",Health Care,55.07,699.07,1.23,Westbrook,Maine,US
-IEX,IDEX Corporation,Industrials,16.58,224.9,1.01,Northbrook,Illinois,US
-IFF,International Flavors & Fragrances Inc.,Materials,19.9,77.98,-1.66,New York City,New York,US
-ILMN,"Illumina, Inc.",Health Care,33.95,224.83,6.72,San Diego,California,US
-INCY,Incyte Corporation,Health Care,23.57,116.28,-1.04,Wilmington,Delaware,US
-INTC,Intel Corporation,Technology,281.91,53.65,4.54,Santa Clara,California,US
-INTU,Intuit Inc.,Technology,72.13,269.89,-1.14,Mountain View,California,US
-INVH,Invitation Homes Inc.,Real Estate,16.06,27.1,-0.55,Dallas,Texas,US
-IP,International Paper Company,Materials,15.44,29.16,-1.88,Memphis,Tennessee,US
-IQV,IQVIA Holdings Inc.,Health Care,44.04,267.56,4.47,Durham,North Carolina,US
-IR,Ingersoll Rand Inc.,Industrials,32.02,82.51,2.08,Davidson,North Carolina,US
-IRM,Iron Mountain Incorporated,Real Estate,32.64,109.66,3.86,Portsmouth,New Hampshire,US
-ISRG,"Intuitive Surgical, Inc.",Health Care,143.85,407.17,1.34,Sunnyvale,California,US
-IT,"Gartner, Inc.",Technology,10.9,172.58,2.14,Stamford,Connecticut,US
-ITW,Illinois Tool Works Inc.,Industrials,76.2,267.56,0.34,Glenview,Illinois,US
-IVZ,Invesco Ltd.,Financials,11.89,26.94,2.51,Atlanta,Georgia,US
-J,Jacobs Solutions Inc.,Industrials,16.65,142.22,-0.25,Dallas,Texas,US
-JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,19.66,210.9,-0.11,Lowell,Arkansas,US
-JBL,Jabil Inc.,Technology,30.11,287.42,20.99,St. Petersburg,Florida,US
-JCI,Johnson Controls International plc,Industrials,82.87,136.8,3.46,Cork,Ireland,non-US
-JNJ,Johnson & Johnson,Health Care,610.9,253.5,-0.85,New Brunswick,New Jersey,US
-JPM,JPMorgan Chase & Co.,Financials,775.46,292.01,0.55,New York City,New York,US
-KDP,Keurig Dr Pepper Inc.,Consumer Staples,44.0,32.33,0.09,Burlington,Massachusetts,US
-KEY,KeyCorp,Financials,18.58,17.41,0.35,Cleveland,Ohio,US
-KEYS,"Keysight Technologies, Inc.",Technology,53.59,314.82,4.03,Santa Rosa,California,US
-KHC,The Kraft Heinz Company,Consumer Staples,27.64,23.31,-1.4,Chicago,Illinois,US
-KIM,Kimco Realty Corporation,Real Estate,16.36,24.33,-0.53,Jericho,New York,US
-KKR,KKR & Co. Inc.,Financials,77.17,85.97,1.09,New York City,New York,US
-KLAC,KLA Corporation,Technology,183.89,140.91,6.18,Milpitas,California,US
-KMB,Kimberly-Clark Corporation,Consumer Staples,34.05,102.38,-1.23,Irving,Texas,US
-KMI,"Kinder Morgan, Inc.",Energy,68.85,30.92,0.26,Houston,Texas,US
-KO,The Coca-Cola Company,Consumer Staples,400.74,93.14,-0.2,Atlanta,Georgia,US
-KR,The Kroger Co.,Consumer Staples,39.77,67.35,1.77,Cincinnati,Ohio,US
+A,"Agilent Technologies, Inc.",Health Care,52.21,185.19,0.97,Santa Clara,California,US
+AAPL,Apple Inc.,Technology,4797.3,328.73,0.66,Cupertino,California,US
+ABBV,AbbVie Inc.,Health Care,503.42,284.88,0.13,North Chicago,Illinois,US
+ABNB,"Airbnb, Inc.",Consumer Discretionary,107.57,182.45,0.13,San Francisco,California,US
+ABT,Abbott Laboratories,Health Care,179.42,103.69,-1.05,North Chicago,Illinois,US
+ACGL,Arch Capital Group Ltd.,Financials,33.89,99.71,0.65,Hamilton,Bermuda,non-US
+ACN,Accenture plc,Technology,126.41,213.98,-3.13,Dublin,Ireland,non-US
+ADBE,Adobe Inc.,Technology,78.79,202.45,0.58,San Jose,California,US
+ADI,"Analog Devices, Inc.",Technology,175.83,362.86,6.96,Wilmington,Massachusetts,US
+ADM,Archer-Daniels-Midland Company,Consumer Staples,29.75,61.72,1.46,Chicago,Illinois,US
+ADP,"Automatic Data Processing, Inc.",Industrials,121.46,306.51,0.53,Roseland,New Jersey,US
+ADSK,"Autodesk, Inc.",Technology,45.67,218.53,0.79,San Francisco,California,US
+AEE,Ameren Corporation,Utilities,29.56,106.76,1.85,St. Louis,Missouri,US
+AEP,"American Electric Power Company, Inc.",Utilities,67.25,123.54,1.65,Columbus,Ohio,US
+AFL,Aflac Incorporated,Financials,56.81,113.31,0.83,Columbus,Georgia,US
+AIG,"American International Group, Inc.",Financials,38.57,73.76,0.64,New York City,New York,US
+AIZ,"Assurant, Inc.",Financials,14.61,296.31,-0.02,Atlanta,Georgia,US
+AJG,Arthur J. Gallagher & Co.,Financials,70.57,275.3,0.05,Rolling Meadows,Illinois,US
+AKAM,"Akamai Technologies, Inc.",Technology,16.15,112.42,1.88,Cambridge,Massachusetts,US
+ALL,The Allstate Corporation,Financials,63.72,251.97,2.9,Northbrook,Illinois,US
+ALLE,Allegion plc,Industrials,15.31,180.08,0.26,Dublin,Ireland,non-US
+AMAT,"Applied Materials, Inc.",Technology,259.16,326.57,7.11,Santa Clara,California,US
+AMCR,Amcor plc,Materials,18.7,40.48,0.97,Warmley,United Kingdom,non-US
+AMD,"Advanced Micro Devices, Inc.",Technology,827.96,507.18,11.6,Santa Clara,California,US
+AME,"AMETEK, Inc.",Industrials,54.25,236.65,2.51,Berwyn,Pennsylvania,US
+AMGN,Amgen Inc.,Health Care,255.15,471.95,1.08,Thousand Oaks,California,US
+AMP,"Ameriprise Financial, Inc.",Financials,41.03,464.43,2.0,Minneapolis,Minnesota,US
+AMT,American Tower Corporation,Real Estate,91.38,196.13,0.27,Boston,Massachusetts,US
+AMZN,"Amazon.com, Inc.",Consumer Discretionary,2798.29,259.43,3.65,Seattle,Washington,US
+ANET,"Arista Networks, Inc.",Technology,277.05,219.67,7.62,Santa Clara,California,US
+AON,Aon plc,Financials,67.14,316.49,1.01,London,United Kingdom,non-US
+APA,APA Corporation,Energy,13.31,39.14,2.86,Houston,Texas,US
+APD,"Air Products and Chemicals, Inc.",Materials,64.32,288.83,2.46,Upper Macungie Township,Pennsylvania,US
+APH,Amphenol Corporation,Technology,190.86,77.4,5.15,Wallingford,Connecticut,US
+APO,"Apollo Global Management, Inc.",Financials,66.93,113.34,6.57,New York City,New York,US
+APP,AppLovin Corporation,Communication Services,150.61,450.08,0.42,Palo Alto,California,US
+ARES,Ares Management Corporation,Financials,41.51,125.67,2.66,Los Angeles,California,US
+ATO,Atmos Energy Corporation,Utilities,27.49,162.72,1.13,Dallas,Texas,US
+AVGO,Broadcom Inc.,Technology,1854.26,389.05,7.87,Palo Alto,California,US
+AVY,Avery Dennison Corporation,Materials,13.08,172.52,0.61,Mentor,Ohio,US
+AWK,"American Water Works Company, Inc.",Utilities,30.52,153.58,0.4,Camden,New Jersey,US
+AXON,"Axon Enterprise, Inc.",Industrials,33.69,414.61,5.96,Scottsdale,Arizona,US
+AXP,American Express Company,Financials,201.33,298.12,3.13,New York City,New York,US
+AZO,"AutoZone, Inc.",Consumer Discretionary,47.91,2962.94,1.23,Memphis,Tennessee,US
+BA,The Boeing Company,Industrials,120.29,152.2,1.12,Arlington,Virginia,US
+BAC,Bank of America Corporation,Financials,319.2,46.11,2.97,Charlotte,North Carolina,US
+BALL,Ball Corporation,Materials,16.41,61.98,-1.2,Broomfield,Colorado,US
+BAX,Baxter International Inc.,Health Care,13.18,25.5,-0.04,Deerfield,Illinois,US
+BBY,"Best Buy Co., Inc.",Consumer Discretionary,19.6,93.44,0.07,Richfield,Minnesota,US
+BDX,"Becton, Dickinson and Company",Health Care,56.47,207.3,-0.14,Franklin Lakes,New Jersey,US
+BE,Bloom Energy Corporation,Industrials,62.5,212.21,10.51,San Jose,California,US
+BG,Bunge Global SA,Consumer Staples,16.88,87.87,1.76,Chesterfield,Missouri,US
+BIIB,Biogen Inc.,Health Care,43.82,296.52,-0.78,Cambridge,Massachusetts,US
+BKNG,Booking Holdings Inc.,Consumer Discretionary,111.36,148.21,1.45,Norwalk,Connecticut,US
+BKR,Baker Hughes Company,Energy,45.41,45.74,3.04,Houston,Texas,US
+BLK,"BlackRock, Inc.",Financials,177.29,1093.04,0.96,New York City,New York,US
+BMY,Bristol-Myers Squibb Company,Health Care,110.16,53.93,0.88,New York City,New York,US
+BNY,The Bank of New York Mellon Corporation,Financials,93.75,139.32,2.91,New York City,New York,US
+BR,"Broadridge Financial Solutions, Inc.",Industrials,21.56,190.98,-0.09,Lake Success,New York,US
+BRK.B,Berkshire Hathaway Inc.,Financials,1219.46,566.62,1.51,Omaha,Nebraska,US
+BRO,"Brown & Brown, Inc.",Financials,23.88,71.37,-0.34,Daytona Beach,Florida,US
+BSX,Boston Scientific Corporation,Health Care,65.71,45.34,-0.81,Marlborough,Massachusetts,US
+BX,Blackstone Inc.,Financials,138.92,111.69,2.96,New York City,New York,US
+C,Citigroup Inc.,Financials,179.21,108.27,2.66,New York City,New York,US
+CAH,"Cardinal Health, Inc.",Health Care,61.22,264.35,0.1,Dublin,Ohio,US
+CARR,Carrier Global Corporation,Industrials,40.51,49.14,0.1,Palm Beach Gardens,Florida,US
+CASY,"Casey's General Stores, Inc.",Consumer Staples,27.82,752.97,0.6,Ankeny,Iowa,US
+CAT,Caterpillar Inc.,Industrials,261.85,569.64,4.59,Irving,Texas,US
+CB,Chubb Limited,Financials,136.12,352.82,1.25,Zurich,Switzerland,non-US
+CBOE,"Cboe Global Markets, Inc.",Financials,38.03,364.22,0.18,Chicago,Illinois,US
+CBRE,"CBRE Group, Inc.",Real Estate,38.95,134.5,2.48,Dallas,Texas,US
+CCI,Crown Castle Inc.,Real Estate,37.48,88.11,0.38,Houston,Texas,US
+CCL,Carnival Corporation Ltd.,Consumer Discretionary,39.45,29.34,2.3,Miami,Florida,US
+CDNS,"Cadence Design Systems, Inc.",Technology,88.72,322.16,4.86,San Jose,California,US
+CDW,CDW Corporation,Technology,22.54,180.3,3.73,Vernon Hills,Illinois,US
+CEG,Constellation Energy Corporation,Utilities,94.97,268.03,6.36,Baltimore,Maryland,US
+CF,"CF Industries Holdings, Inc.",Materials,16.2,107.07,1.57,Deerfield,Illinois,US
+CFG,"Citizens Financial Group, Inc.",Financials,22.97,54.52,2.15,Providence,Rhode Island,US
+CHD,"Church & Dwight Co., Inc.",Consumer Staples,26.01,109.64,-0.3,Ewing,New Jersey,US
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,16.82,145.69,5.4,Eden Prairie,Minnesota,US
+CHTR,"Charter Communications, Inc.",Communication Services,28.31,173.14,0.46,Stamford,Connecticut,US
+CI,The Cigna Group,Health Care,67.06,253.76,2.57,Bloomfield,Connecticut,US
+CIEN,Ciena Corporation,Technology,42.25,297.93,6.62,Hanover,Maryland,US
+CINF,Cincinnati Financial Corporation,Financials,26.88,175.12,1.45,Fairfield,Ohio,US
+CL,Colgate-Palmolive Company,Consumer Staples,75.14,94.25,0.0,New York City,New York,US
+CMCSA,Comcast Corporation,Communication Services,90.63,25.54,-0.2,Philadelphia,Pennsylvania,US
+CME,CME Group Inc.,Financials,110.27,306.66,-0.12,Chicago,Illinois,US
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Discretionary,43.77,34.59,-2.45,Newport Beach,California,US
+CMI,Cummins Inc.,Industrials,59.92,435.25,2.65,Columbus,Indiana,US
+CMS,CMS Energy Corporation,Utilities,21.56,68.73,1.24,Jackson,Michigan,US
+CNC,Centene Corporation,Health Care,30.74,62.23,4.66,St. Louis,Missouri,US
+CNP,"CenterPoint Energy, Inc.",Utilities,25.94,39.38,1.65,Houston,Texas,US
+COF,Capital One Financial Corporation,Financials,103.84,169.27,3.52,Tysons Corner,Virginia,US
+COHR,Coherent Corp.,Technology,56.59,287.37,10.96,Saxonburg,Pennsylvania,US
+COIN,"Coinbase Global, Inc.",Financials,24.5,92.87,7.28,New York City,New York,US
+COP,ConocoPhillips,Energy,152.66,127.07,2.86,Houston,Texas,US
+COR,"Cencora, Inc.",Health Care,66.66,349.36,-0.02,Conshohocken,Pennsylvania,US
+COST,Costco Wholesale Corporation,Consumer Staples,451.86,1019.7,0.61,Issaquah,Washington,US
+CPAY,"Corpay, Inc.",Financials,30.37,462.51,2.78,Atlanta,Georgia,US
+CPRT,"Copart, Inc.",Industrials,30.16,32.57,-0.82,Dallas,Texas,US
+CRH,CRH plc,Materials,56.72,85.26,1.13,Dublin,Ireland,non-US
+CRL,"Charles River Laboratories International, Inc.",Health Care,16.28,341.09,0.69,Wilmington,Massachusetts,US
+CRM,"Salesforce, Inc.",Technology,131.05,159.24,1.58,San Francisco,California,US
+CRWD,"CrowdStrike Holdings, Inc.",Technology,247.4,241.1,2.54,Austin,Texas,US
+CSCO,"Cisco Systems, Inc.",Technology,493.69,125.22,4.22,San Jose,California,US
+CSGP,"CoStar Group, Inc.",Real Estate,12.33,30.42,1.94,Washington,District of Columbia,US
+CSX,CSX Corporation,Industrials,87.43,47.2,0.81,Jacksonville,Florida,US
+CTAS,Cintas Corporation,Industrials,89.5,225.39,3.58,Mason,Ohio,US
+CTSH,Cognizant Technology Solutions Corporation,Technology,26.19,58.14,0.76,Teaneck,New Jersey,US
+CVNA,Carvana Co.,Consumer Discretionary,86.21,77.37,0.82,Tempe,Arizona,US
+CVS,CVS Health Corporation,Health Care,100.1,78.27,1.99,Woonsocket,Rhode Island,US
+CVX,Chevron Corporation,Energy,385.92,196.74,2.04,Houston,Texas,US
+D,"Dominion Energy, Inc.",Utilities,56.8,64.58,1.85,Richmond,Virginia,US
+DAL,"Delta Air Lines, Inc.",Industrials,52.42,80.11,0.89,Atlanta,Georgia,US
+DASH,"DoorDash, Inc.",Consumer Discretionary,73.63,169.94,2.34,San Francisco,California,US
+DD,"DuPont de Nemours, Inc.",Industrials,20.55,152.11,2.12,Wilmington,Delaware,US
+DDOG,"Datadog, Inc.",Technology,72.26,201.23,8.01,New York City,New York,US
+DE,Deere & Company,Industrials,165.42,613.52,1.57,Moline,Illinois,US
+DELL,Dell Technologies Inc.,Technology,222.38,349.76,8.39,Round Rock,Texas,US
+DG,Dollar General Corporation,Consumer Staples,30.99,140.44,2.31,Goodlettsville,Tennessee,US
+DGX,Quest Diagnostics Incorporated,Health Care,29.95,271.33,1.03,Secaucus,New Jersey,US
+DHI,"D.R. Horton, Inc.",Consumer Discretionary,37.02,132.35,-0.29,Arlington,Texas,US
+DHR,Danaher Corporation,Health Care,164.61,234.16,1.26,Washington,District of Columbia,US
+DIS,The Walt Disney Company,Communication Services,218.21,126.37,0.1,Burbank,California,US
+DLR,"Digital Realty Trust, Inc.",Real Estate,65.02,172.14,2.6,Austin,Texas,US
+DLTR,"Dollar Tree, Inc.",Consumer Staples,27.67,147.5,0.54,Chesapeake,Virginia,US
+DOC,"Healthpeak Properties, Inc.",Real Estate,13.99,19.92,0.76,Denver,Colorado,US
+DOV,Dover Corporation,Industrials,26.39,195.98,2.04,Downers Grove,Illinois,US
+DOW,Dow Inc.,Materials,18.6,25.75,2.88,Midland,Michigan,US
+DRI,"Darden Restaurants, Inc.",Consumer Discretionary,26.19,231.51,1.5,Orlando,Florida,US
+DTE,DTE Energy Company,Utilities,27.86,133.87,1.26,Detroit,Michigan,US
+DUK,Duke Energy Corporation,Utilities,97.68,125.28,1.1,Charlotte,North Carolina,US
+DVN,Devon Energy Corporation,Energy,45.86,39.88,1.14,Oklahoma City,Oklahoma,US
+DXCM,"DexCom, Inc.",Health Care,30.0,79.5,2.09,San Diego,California,US
+EBAY,eBay Inc.,Consumer Discretionary,44.34,99.63,-1.55,San Jose,California,US
+ECHO,EchoStar Corporation,Communication Services,29.05,99.9,5.35,Englewood,Colorado,US
+ECL,Ecolab Inc.,Materials,83.76,298.8,0.63,Saint Paul,Minnesota,US
+ED,"Consolidated Edison, Inc.",Utilities,42.1,113.86,0.29,New York City,New York,US
+EFX,Equifax Inc.,Industrials,19.46,166.37,-0.63,Atlanta,Georgia,US
+EG,"Everest Group, Ltd.",Financials,14.83,386.66,0.55,Hamilton,Bermuda,non-US
+EIX,Edison International,Utilities,24.37,63.33,1.26,Rosemead,California,US
+EL,The Estée Lauder Companies Inc.,Consumer Staples,38.01,105.07,-0.41,New York City,New York,US
+ELV,"Elevance Health, Inc.",Health Care,79.58,366.95,2.62,Indianapolis,Indiana,US
+EME,"EMCOR Group, Inc.",Industrials,30.05,681.35,4.3,Norwalk,Connecticut,US
+EMR,Emerson Electric Co.,Industrials,88.85,159.3,1.52,Ferguson,Missouri,US
+EOG,"EOG Resources, Inc.",Energy,72.7,138.6,3.24,Houston,Texas,US
+EQIX,"Equinix, Inc.",Real Estate,103.56,1049.55,1.46,Redwood City,California,US
+EQT,EQT Corporation,Energy,28.61,45.74,0.59,Pittsburgh,Pennsylvania,US
+ES,Eversource Energy,Utilities,26.01,69.04,0.79,Hartford,Connecticut,US
+ESS,"Essex Property Trust, Inc.",Real Estate,17.98,270.56,-0.18,San Mateo,California,US
+ETN,Eaton Corporation plc,Industrials,128.83,331.68,5.22,Dublin,Ireland,non-US
+ETR,Entergy Corporation,Utilities,49.5,103.61,2.51,New Orleans,Louisiana,US
+EVRG,"Evergy, Inc.",Utilities,18.9,81.97,1.65,Kansas City,Missouri,US
+EW,Edwards Lifesciences Corporation,Health Care,61.27,106.3,-0.37,Irvine,California,US
+EXC,Exelon Corporation,Utilities,44.68,43.28,1.15,Chicago,Illinois,US
+EXE,Expand Energy Corporation,Energy,18.83,81.32,1.4,Oklahoma City,Oklahoma,US
+EXPD,"Expeditors International of Washington, Inc.",Industrials,25.92,199.37,1.47,Seattle,Washington,US
+EXPE,"Expedia Group, Inc.",Consumer Discretionary,28.04,233.66,1.64,Seattle,Washington,US
+EXR,Extra Space Storage Inc.,Real Estate,34.25,155.23,0.08,Salt Lake City,Utah,US
+F,Ford Motor Company,Consumer Discretionary,46.29,11.61,1.57,Dearborn,Michigan,US
+FANG,"Diamondback Energy, Inc.",Energy,46.63,166.49,2.4,Midland,Texas,US
+FAST,Fastenal Company,Industrials,59.47,51.84,1.17,Winona,Minnesota,US
+FCX,Freeport-McMoRan Inc.,Materials,72.5,50.49,4.95,Phoenix,Arizona,US
+FDX,FedEx Corporation,Industrials,70.92,299.65,2.55,Memphis,Tennessee,US
+FDXF,"FedEx Freight Holding Company, Inc.",Industrials,17.94,119.96,4.23,Memphis,Tennessee,US
+FE,FirstEnergy Corp.,Utilities,25.74,44.49,0.7,Akron,Ohio,US
+FERG,Ferguson Enterprises Inc.,Industrials,46.24,239.01,1.46,Newport News,Virginia,US
+FFIV,"F5, Inc.",Technology,25.02,441.85,1.12,Seattle,Washington,US
+FICO,Fair Isaac Corporation,Technology,13.67,633.13,-3.78,Bozeman,Montana,US
+FIS,"Fidelity National Information Services, Inc.",Financials,12.37,23.98,4.35,Jacksonville,Florida,US
+FISV,"Fiserv, Inc.",Financials,25.98,48.84,3.65,Brookfield,Wisconsin,US
+FITB,Fifth Third Bancorp,Financials,41.69,45.97,2.09,Cincinnati,Ohio,US
+FIX,"Comfort Systems USA, Inc.",Industrials,42.52,1209.93,4.94,Houston,Texas,US
+FLEX,Flex Ltd.,Technology,32.22,87.2,6.98,Austin,Texas,US
+FOXA,Fox Corporation,Communication Services,28.87,68.48,-0.84,New York City,New York,US
+FSLR,"First Solar, Inc.",Technology,15.93,148.21,5.46,Tempe,Arizona,US
+FTNT,"Fortinet, Inc.",Technology,131.68,179.48,3.07,Sunnyvale,California,US
+FTV,Fortive Corporation,Industrials,19.22,63.63,1.39,Everett,Washington,US
+GD,General Dynamics Corporation,Industrials,97.06,359.28,0.08,Reston,Virginia,US
+GDDY,GoDaddy Inc.,Technology,12.52,98.83,-2.74,Tempe,Arizona,US
+GE,GE Aerospace,Industrials,342.92,331.85,3.64,Evendale,Ohio,US
+GEHC,GE HealthCare Technologies Inc.,Health Care,34.66,76.73,-0.58,Chicago,Illinois,US
+GEN,Gen Digital Inc.,Technology,18.47,30.85,1.58,Tempe,Arizona,US
+GEV,GE Vernova Inc.,Industrials,214.45,805.2,4.97,Cambridge,Massachusetts,US
+GILD,"Gilead Sciences, Inc.",Health Care,191.65,154.56,-0.44,Foster City,California,US
+GIS,"General Mills, Inc.",Consumer Staples,16.46,30.8,1.68,Golden Valley,Minnesota,US
+GL,Globe Life Inc.,Financials,10.71,139.28,-1.06,McKinney,Texas,US
+GLW,Corning Incorporated,Technology,96.47,111.99,6.06,Corning,New York,US
+GM,General Motors Company,Consumer Discretionary,70.32,83.37,0.99,Detroit,Michigan,US
+GNRC,Generac Holdings Inc.,Industrials,13.44,227.57,4.17,Waukesha,Wisconsin,US
+GOOGL,Alphabet Inc.,Communication Services,3419.98,279.92,5.23,Mountain View,California,US
+GPC,Genuine Parts Company,Consumer Discretionary,15.95,115.74,2.8,Atlanta,Georgia,US
+GPN,Global Payments Inc.,Financials,22.67,85.68,0.75,Atlanta,Georgia,US
+GRMN,Garmin Ltd.,Consumer Discretionary,52.68,273.16,-0.02,Schaffhausen,Switzerland,non-US
+GS,"The Goldman Sachs Group, Inc.",Financials,246.61,814.51,2.72,New York City,New York,US
+GWW,"W.W. Grainger, Inc.",Industrials,66.0,1401.25,0.55,Lake Forest,Illinois,US
+HAL,Halliburton Company,Energy,23.88,28.66,3.54,Houston,Texas,US
+HAS,"Hasbro, Inc.",Consumer Discretionary,16.24,115.15,-2.33,Pawtucket,Rhode Island,US
+HBAN,Huntington Bancshares Incorporated,Financials,26.41,13.07,1.79,Columbus,Ohio,US
+HCA,"HCA Healthcare, Inc.",Health Care,104.72,483.7,0.99,Nashville,Tennessee,US
+HD,"The Home Depot, Inc.",Consumer Discretionary,329.34,330.11,0.48,Atlanta,Georgia,US
+HIG,"The Hartford Insurance Group, Inc.",Financials,33.58,123.97,0.83,Hartford,Connecticut,US
+HLT,Hilton Worldwide Holdings Inc.,Consumer Discretionary,78.89,350.51,0.06,Tysons Corner,Virginia,US
+HON,Honeywell International Inc.,Industrials,70.08,221.11,2.39,Charlotte,North Carolina,US
+HONA,Honeywell Aerospace Inc.,Industrials,53.56,168.99,1.51,Phoenix,Arizona,US
+HOOD,"Robinhood Markets, Inc.",Financials,65.12,72.43,12.12,Menlo Park,California,US
+HPE,Hewlett Packard Enterprise Company,Technology,62.59,47.15,6.29,Houston,Texas,US
+HPQ,HP Inc.,Technology,26.13,28.98,2.19,Palo Alto,California,US
+HST,"Host Hotels & Resorts, Inc.",Real Estate,16.68,24.01,1.44,Bethesda,Maryland,US
+HSY,The Hershey Company,Consumer Staples,33.92,168.82,0.92,Hershey,Pennsylvania,US
+HUBB,Hubbell Incorporated,Industrials,22.61,428.01,1.8,Shelton,Connecticut,US
+HUM,Humana Inc.,Health Care,51.52,429.11,0.76,Louisville,Kentucky,US
+HWM,Howmet Aerospace Inc.,Industrials,96.08,240.92,2.55,Pittsburgh,Pennsylvania,US
+IBKR,"Interactive Brokers Group, Inc.",Financials,36.37,80.27,5.41,Greenwich,Connecticut,US
+IBM,International Business Machines Corporation,Technology,255.15,270.82,1.14,Armonk,New York,US
+ICE,"Intercontinental Exchange, Inc.",Financials,97.67,173.97,0.22,Atlanta,Georgia,US
+IDXX,"IDEXX Laboratories, Inc.",Health Care,55.68,706.9,1.12,Westbrook,Maine,US
+IEX,IDEX Corporation,Industrials,16.74,227.03,0.95,Northbrook,Illinois,US
+IFF,International Flavors & Fragrances Inc.,Materials,20.22,79.23,1.6,New York City,New York,US
+ILMN,"Illumina, Inc.",Health Care,34.93,231.32,2.89,San Diego,California,US
+INCY,Incyte Corporation,Health Care,23.99,118.36,1.79,Wilmington,Delaware,US
+INTC,Intel Corporation,Technology,307.86,58.59,9.21,Santa Clara,California,US
+INTU,Intuit Inc.,Technology,73.23,274.02,1.53,Mountain View,California,US
+INVH,Invitation Homes Inc.,Real Estate,16.08,27.13,0.11,Dallas,Texas,US
+IP,International Paper Company,Materials,15.54,29.35,0.65,Memphis,Tennessee,US
+IQV,IQVIA Holdings Inc.,Health Care,44.26,268.89,0.5,Durham,North Carolina,US
+IR,Ingersoll Rand Inc.,Industrials,32.1,82.73,0.27,Davidson,North Carolina,US
+IRM,Iron Mountain Incorporated,Real Estate,33.13,111.31,1.5,Portsmouth,New Hampshire,US
+ISRG,"Intuitive Surgical, Inc.",Health Care,144.93,410.22,0.75,Sunnyvale,California,US
+IT,"Gartner, Inc.",Technology,10.69,169.22,-1.95,Stamford,Connecticut,US
+ITW,Illinois Tool Works Inc.,Industrials,77.25,271.24,1.38,Glenview,Illinois,US
+IVZ,Invesco Ltd.,Financials,12.15,27.53,2.19,Atlanta,Georgia,US
+J,Jacobs Solutions Inc.,Industrials,16.9,144.41,1.54,Dallas,Texas,US
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,20.45,219.34,4.0,Lowell,Arkansas,US
+JBL,Jabil Inc.,Technology,32.27,308.0,7.16,St. Petersburg,Florida,US
+JCI,Johnson Controls International plc,Industrials,85.11,140.51,2.71,Cork,Ireland,non-US
+JNJ,Johnson & Johnson,Health Care,609.51,252.92,-0.23,New Brunswick,New Jersey,US
+JPM,JPMorgan Chase & Co.,Financials,799.07,300.9,3.04,New York City,New York,US
+KDP,Keurig Dr Pepper Inc.,Consumer Staples,44.61,32.78,1.39,Burlington,Massachusetts,US
+KEY,KeyCorp,Financials,18.99,17.8,2.24,Cleveland,Ohio,US
+KEYS,"Keysight Technologies, Inc.",Technology,56.28,330.58,5.01,Santa Rosa,California,US
+KHC,The Kraft Heinz Company,Consumer Staples,27.87,23.5,0.82,Chicago,Illinois,US
+KIM,Kimco Realty Corporation,Real Estate,16.49,24.52,0.78,Jericho,New York,US
+KKR,KKR & Co. Inc.,Financials,80.28,89.44,4.04,New York City,New York,US
+KLAC,KLA Corporation,Technology,197.45,151.3,7.37,Milpitas,California,US
+KMB,Kimberly-Clark Corporation,Consumer Staples,34.02,102.29,-0.09,Irving,Texas,US
+KMI,"Kinder Morgan, Inc.",Energy,70.79,31.79,2.81,Houston,Texas,US
+KO,The Coca-Cola Company,Consumer Staples,399.23,92.79,-0.38,Atlanta,Georgia,US
+KR,The Kroger Co.,Consumer Staples,39.79,67.38,0.04,Cincinnati,Ohio,US
 KVUE,Kenvue Inc.,Consumer Staples,,,,Skillman,New Jersey,US
-L,Loews Corporation,Financials,20.9,102.23,0.18,New York City,New York,US
-LDOS,"Leidos Holdings, Inc.",Industrials,16.74,133.41,-1.08,Reston,Virginia,US
-LEN,Lennar Corporation,Consumer Discretionary,16.63,69.93,-2.14,Miami,Florida,US
-LH,Labcorp Holdings Inc.,Health Care,30.8,379.7,1.51,Burlington,North Carolina,US
-LHX,"L3Harris Technologies, Inc.",Industrials,47.75,256.42,-2.2,Melbourne,Florida,US
-LII,Lennox International Inc.,Industrials,11.85,342.81,-2.51,Richardson,Texas,US
-LIN,Linde plc,Materials,224.91,487.91,0.01,Guildford,United Kingdom,non-US
-LITE,Lumentum Holdings Inc.,Technology,57.11,630.44,7.72,San Jose,California,US
-LLY,Eli Lilly and Company,Health Care,1183.68,1331.11,-1.21,Indianapolis,Indiana,US
-LMT,Lockheed Martin Corporation,Industrials,133.46,578.3,-1.69,Bethesda,Maryland,US
-LNT,Alliant Energy Corporation,Utilities,17.85,68.86,-0.4,Madison,Wisconsin,US
-LOW,"Lowe's Companies, Inc.",Consumer Discretionary,120.91,215.51,-0.57,Mooresville,North Carolina,US
-LRCX,Lam Research Corporation,Technology,231.35,184.87,7.94,Fremont,California,US
-LUV,Southwest Airlines Co.,Industrials,20.17,41.23,-2.62,Dallas,Texas,US
-LYB,LyondellBasell Industries N.V.,Materials,14.5,44.88,-3.32,Rotterdam,Netherlands,non-US
-LYV,"Live Nation Entertainment, Inc.",Communication Services,44.84,192.51,-0.39,Beverly Hills,California,US
-MA,Mastercard Incorporated,Financials,562.96,642.64,0.43,Harrison,New York,US
-MAA,"Mid-America Apartment Communities, Inc.",Real Estate,13.95,117.28,0.54,Memphis,Tennessee,US
-MAR,"Marriott International, Inc.",Consumer Discretionary,103.2,395.77,-0.56,Bethesda,Maryland,US
-MAS,Masco Corporation,Industrials,15.14,77.12,-0.04,Livonia,Michigan,US
-MCD,McDonald's Corporation,Consumer Discretionary,197.43,279.0,-1.31,Chicago,Illinois,US
-MCHP,Microchip Technology Incorporated,Technology,32.2,59.3,4.47,Chandler,Arizona,US
-MCK,McKesson Corporation,Health Care,120.85,1036.58,-0.65,Irving,Texas,US
-MCO,Moody's Corporation,Financials,80.36,464.01,1.92,New York City,New York,US
-MDLZ,"Mondelez International, Inc.",Consumer Staples,79.89,62.59,-1.15,Chicago,Illinois,US
-MDT,Medtronic plc,Health Care,115.62,94.45,0.18,Galway,Ireland,non-US
-MET,"MetLife, Inc.",Financials,54.64,85.99,0.83,New York City,New York,US
-META,"Meta Platforms, Inc.",Communication Services,1729.96,677.91,3.07,Menlo Park,California,US
-MKC,"McCormick & Company, Incorporated",Consumer Staples,12.62,46.91,-2.29,Hunt Valley,Maryland,US
-MLM,"Martin Marietta Materials, Inc.",Materials,38.42,540.96,-1.04,Raleigh,North Carolina,US
-MMM,3M Company,Industrials,92.31,178.65,0.22,Saint Paul,Minnesota,US
-MNST,Monster Beverage Corporation,Consumer Staples,86.08,43.94,1.24,Corona,California,US
-MO,"Altria Group, Inc.",Consumer Staples,124.77,74.72,1.48,Richmond,Virginia,US
-MPC,Marathon Petroleum Corporation,Energy,95.61,340.47,1.54,Findlay,Ohio,US
-MPWR,"Monolithic Power Systems, Inc.",Technology,67.96,1382.66,7.99,Kirkland,Washington,US
-MRK,"Merck & Co., Inc.",Health Care,331.27,134.27,-1.23,Kenilworth,New Jersey,US
-MRNA,"Moderna, Inc.",Health Care,88.17,220.83,1.01,Cambridge,Massachusetts,US
-MRSH,"Marsh & McLennan Companies, Inc.",Financials,98.3,206.74,0.45,New York City,New York,US
-MRVL,"Marvell Technology, Inc.",Technology,139.56,159.15,6.7,Santa Clara,California,US
-MS,Morgan Stanley,Financials,252.53,161.36,1.97,New York City,New York,US
-MSCI,MSCI Inc.,Financials,45.97,632.35,0.72,New York City,New York,US
-MSFT,Microsoft Corporation,Technology,3137.76,422.29,0.0,Redmond,Washington,US
-MSI,"Motorola Solutions, Inc.",Technology,89.74,542.24,0.02,Chicago,Illinois,US
-MTB,M&T Bank Corporation,Financials,26.59,185.01,0.4,Buffalo,New York,US
-MTD,Mettler-Toledo International Inc.,Health Care,33.32,1662.9,3.93,Columbus,Ohio,US
-MU,"Micron Technology, Inc.",Technology,903.87,801.79,7.87,Boise,Idaho,US
-NDAQ,"Nasdaq, Inc.",Financials,61.08,109.27,0.54,New York City,New York,US
-NDSN,Nordson Corporation,Industrials,18.14,325.6,2.04,Westlake,Ohio,US
-NEE,"NextEra Energy, Inc.",Utilities,167.07,80.09,1.12,Juno Beach,Florida,US
-NEM,Newmont Corporation,Materials,107.17,102.86,-0.18,Denver,Colorado,US
-NFLX,"Netflix, Inc.",Communication Services,248.17,59.6,1.76,Los Gatos,California,US
-NI,NiSource Inc.,Utilities,20.0,41.7,-0.31,Merrillville,Indiana,US
-NKE,"NIKE, Inc.",Consumer Discretionary,49.89,33.59,-0.62,Washington County,Oregon,US
-NOC,Northrop Grumman Corporation,Industrials,77.34,544.36,-2.52,West Falls Church,Virginia,US
-NOW,"ServiceNow, Inc.",Technology,78.48,75.91,-1.76,Santa Clara,California,US
-NRG,"NRG Energy, Inc.",Utilities,21.82,103.8,2.83,Houston,Texas,US
-NSC,Norfolk Southern Corporation,Industrials,69.39,308.96,-1.34,Atlanta,Georgia,US
-NTAP,"NetApp, Inc.",Technology,34.88,177.62,4.67,San Jose,California,US
-NTRS,Northern Trust Corporation,Financials,27.61,150.89,0.79,Chicago,Illinois,US
-NUE,Nucor Corporation,Materials,55.28,243.66,1.15,Charlotte,North Carolina,US
-NVDA,NVIDIA Corporation,Technology,2976.89,123.28,3.41,Santa Clara,California,US
-NVR,"NVR, Inc.",Consumer Discretionary,13.09,4920.13,-0.48,Reston,Virginia,US
-NXPI,NXP Semiconductors N.V.,Technology,63.71,252.66,4.55,Eindhoven,Netherlands,non-US
-O,Realty Income Corporation,Real Estate,54.85,57.98,-0.87,San Diego,California,US
-ODFL,"Old Dominion Freight Line, Inc.",Industrials,33.68,162.42,-0.56,Thomasville,North Carolina,US
-OKE,"ONEOK, Inc.",Energy,53.91,85.52,-0.88,Tulsa,Oklahoma,US
-OMC,Omnicom Group Inc.,Communication Services,23.34,85.09,-2.92,New York City,New York,US
-ON,ON Semiconductor Corporation,Technology,25.17,64.65,6.67,Phoenix,Arizona,US
-ORCL,Oracle Corporation,Technology,340.8,112.42,3.79,Austin,Texas,US
-ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary,69.51,85.93,0.12,Springfield,Missouri,US
-OTIS,Otis Worldwide Corporation,Industrials,26.14,68.66,-0.35,Farmington,Connecticut,US
-OXY,Occidental Petroleum Corporation,Energy,48.32,48.34,1.02,Houston,Texas,US
-P,"Everpure, Inc.",Technology,40.37,121.16,11.88,Santa Clara,California,US
-PANW,"Palo Alto Networks, Inc.",Technology,372.41,455.27,3.56,Santa Clara,California,US
-PAYX,"Paychex, Inc.",Industrials,38.14,107.13,0.71,Penfield,New York,US
-PCAR,PACCAR Inc,Industrials,54.26,103.07,-0.45,Bellevue,Washington,US
-PCG,PG&E Corporation,Utilities,31.78,14.43,-2.3,Oakland,California,US
-PEG,Public Service Enterprise Group Incorporated,Utilities,35.82,71.87,0.5,Newark,New Jersey,US
-PEP,"PepsiCo, Inc.",Consumer Staples,185.47,136.1,-0.92,Purchase,New York,US
-PFE,Pfizer Inc.,Health Care,145.35,25.5,-4.1,New York City,New York,US
-PFG,"Principal Financial Group, Inc.",Financials,19.79,92.41,-0.87,Des Moines,Iowa,US
-PG,The Procter & Gamble Company,Consumer Staples,401.31,172.78,0.55,Cincinnati,Ohio,US
-PGR,The Progressive Corporation,Financials,129.32,223.17,1.29,Mayfield Village,Ohio,US
-PH,Parker-Hannifin Corporation,Industrials,115.05,912.28,0.17,Cleveland,Ohio,US
-PHM,"PulteGroup, Inc.",Consumer Discretionary,21.5,114.7,-1.23,Atlanta,Georgia,US
-PKG,Packaging Corporation of America,Materials,20.58,232.37,-0.51,Lake Forest,Illinois,US
-PLD,"Prologis, Inc.",Real Estate,121.84,125.66,-1.23,San Francisco,California,US
-PLTR,Palantir Technologies Inc.,Technology,439.66,182.96,2.81,Aventura,Florida,US
-PM,Philip Morris International Inc.,Consumer Staples,276.04,177.11,-1.88,New York City,New York,US
-PNC,"The PNC Financial Services Group, Inc.",Financials,76.06,191.48,0.56,Pittsburgh,Pennsylvania,US
-PNW,Pinnacle West Capital Corporation,Utilities,11.96,98.71,0.58,Phoenix,Arizona,US
-PPG,"PPG Industries, Inc.",Materials,25.16,113.2,-0.79,Pittsburgh,Pennsylvania,US
-PPL,PPL Corporation,Utilities,24.4,32.43,0.37,Allentown,Pennsylvania,US
-PRU,"Prudential Financial, Inc.",Financials,35.93,104.07,0.58,Newark,New Jersey,US
-PSA,Public Storage,Real Estate,62.73,323.04,1.61,Glendale,California,US
-PSX,Phillips 66,Energy,93.76,234.98,2.19,Houston,Texas,US
-PTC,PTC Inc.,Technology,21.32,196.49,0.1,Boston,Massachusetts,US
-PWR,"Quanta Services, Inc.",Industrials,91.11,606.01,4.25,Houston,Texas,US
-PYPL,"PayPal Holdings, Inc.",Financials,45.91,53.67,1.17,San Jose,California,US
-Q,"Qnity Electronics, Inc.",Technology,23.04,110.11,7.2,Wilmington,Delaware,US
-QCOM,QUALCOMM Incorporated,Technology,167.87,157.21,7.69,San Diego,California,US
-RCL,Royal Caribbean Cruises Ltd.,Consumer Discretionary,81.89,306.17,-1.07,Miami,Florida,US
-RDDT,"Reddit, Inc.",Communication Services,18.82,97.84,1.85,San Francisco,California,US
-REG,Regency Centers Corporation,Real Estate,13.56,72.71,-0.23,Jacksonville,Florida,US
-REGN,"Regeneron Pharmaceuticals, Inc.",Health Care,102.1,1022.52,1.19,Tarrytown,New York,US
-RF,Regions Financial Corporation,Financials,20.0,23.53,0.77,Birmingham,Alabama,US
-RJF,"Raymond James Financial, Inc.",Financials,28.34,147.33,0.01,St. Petersburg,Florida,US
-RL,Ralph Lauren Corporation,Consumer Discretionary,22.84,383.36,1.95,New York City,New York,US
-RMD,ResMed Inc.,Health Care,33.4,237.42,0.02,San Diego,California,US
-ROK,"Rockwell Automation, Inc.",Industrials,42.24,380.33,2.62,Milwaukee,Wisconsin,US
-ROP,"Roper Technologies, Inc.",Technology,44.05,445.35,-0.28,Sarasota,Florida,US
-ROST,"Ross Stores, Inc.",Consumer Discretionary,63.25,197.99,2.85,Dublin,California,US
-RSG,"Republic Services, Inc.",Industrials,73.98,241.58,0.36,Phoenix,Arizona,US
-RTX,RTX Corporation,Industrials,264.98,196.61,-1.52,Waltham,Massachusetts,US
-RVTY,"Revvity, Inc.",Health Care,17.43,156.16,6.27,Waltham,Massachusetts,US
-SBAC,SBA Communications Corporation,Real Estate,19.53,184.03,1.44,Boca Raton,Florida,US
-SBUX,Starbucks Corporation,Consumer Discretionary,114.67,100.61,-2.23,Seattle,Washington,US
-SCHW,The Charles Schwab Corporation,Financials,154.81,89.52,0.45,Westlake,Texas,US
-SHW,The Sherwin-Williams Company,Materials,80.83,334.95,-0.08,Cleveland,Ohio,US
-SJM,The J. M. Smucker Company,Consumer Staples,13.28,124.34,-0.87,Orrville,Ohio,US
-SLB,SLB N.V.,Energy,62.19,41.9,0.26,Houston,Texas,US
-SMCI,"Super Micro Computer, Inc.",Technology,15.14,23.04,9.25,San Jose,California,US
-SNA,Snap-on Incorporated,Industrials,17.33,335.16,0.27,Kenosha,Wisconsin,US
-SNDK,Sandisk Corporation,Technology,13.47,92.01,11.87,Milpitas,California,US
-SNPS,"Synopsys, Inc.",Technology,86.45,451.12,0.87,Sunnyvale,California,US
-SO,The Southern Company,Utilities,104.38,90.74,-0.83,Atlanta,Georgia,US
-SOLV,Solventum Corporation,Health Care,14.78,86.86,0.4,Saint Paul,Minnesota,US
-SPG,"Simon Property Group, Inc.",Real Estate,83.0,218.79,-0.56,Indianapolis,Indiana,US
-SPGI,S&P Global Inc.,Financials,132.12,448.22,1.99,New York City,New York,US
-SRE,Sempra,Utilities,50.6,77.38,0.08,San Diego,California,US
-STE,STERIS plc,Health Care,24.36,249.87,0.76,Dublin,Ireland,non-US
-STLD,"Steel Dynamics, Inc.",Materials,29.98,209.19,1.75,Fort Wayne,Indiana,US
-STT,State Street Corporation,Financials,41.1,150.67,0.97,Boston,Massachusetts,US
-STX,Seagate Technology Holdings plc,Technology,129.06,567.56,11.14,Dublin,Ireland,non-US
-STZ,"Constellation Brands, Inc.",Consumer Staples,23.34,137.92,-2.01,Rochester,New York,US
-SW,Smurfit Westrock Plc,Materials,19.62,37.46,-0.43,Dublin,Ireland,non-US
-SWK,"Stanley Black & Decker, Inc.",Industrials,14.59,96.64,1.34,New Britain,Connecticut,US
-SWKS,"Skyworks Solutions, Inc.",Technology,11.87,78.92,3.26,Irvine,California,US
-SYF,Synchrony Financial,Financials,19.54,60.06,1.2,Stamford,Connecticut,US
-SYK,Stryker Corporation,Health Care,111.7,291.2,-0.78,Kalamazoo,Michigan,US
-SYY,Sysco Corporation,Consumer Staples,37.23,75.67,-0.86,Houston,Texas,US
-T,AT&T Inc.,Communication Services,153.7,22.43,0.58,Dallas,Texas,US
-TDG,TransDigm Group Incorporated,Industrials,68.33,1236.03,-1.05,Cleveland,Ohio,US
-TDY,Teledyne Technologies Incorporated,Technology,29.86,644.15,0.42,Thousand Oaks,California,US
-TEL,TE Connectivity plc,Technology,59.11,204.17,1.47,Galway,Ireland,non-US
-TER,"Teradyne, Inc.",Technology,37.16,237.69,9.07,North Reading,Massachusetts,US
-TFC,Truist Financial Corporation,Financials,48.91,40.81,1.34,Charlotte,North Carolina,US
-TGT,Target Corporation,Consumer Staples,73.77,162.37,2.37,Minneapolis,Minnesota,US
-TJX,"The TJX Companies, Inc.",Consumer Discretionary,153.8,139.82,2.59,Framingham,Massachusetts,US
-TMO,Thermo Fisher Scientific Inc.,Health Care,258.24,698.45,5.4,Waltham,Massachusetts,US
-TMUS,"T-Mobile US, Inc.",Communication Services,165.26,154.07,-1.15,Bellevue,Washington,US
-TPL,Texas Pacific Land Corporation,Energy,17.97,260.48,1.51,Dallas,Texas,US
-TPR,"Tapestry, Inc.",Consumer Discretionary,23.62,119.02,1.2,New York City,New York,US
-TRGP,Targa Resources Corp.,Energy,62.3,290.5,-0.07,Houston,Texas,US
-TRMB,Trimble Inc.,Technology,12.93,55.48,7.52,Westminster,Colorado,US
-TROW,"T. Rowe Price Group, Inc.",Financials,19.64,92.1,-0.21,Baltimore,Maryland,US
-TRV,"The Travelers Companies, Inc.",Financials,76.23,371.97,-0.19,New York City,New York,US
-TSCO,Tractor Supply Company,Consumer Discretionary,18.0,34.55,0.73,Brentwood,Tennessee,US
-TSLA,"Tesla, Inc.",Consumer Discretionary,1439.3,363.56,-0.72,Austin,Texas,US
-TSN,"Tyson Foods, Inc.",Consumer Staples,22.23,63.33,-0.14,Springdale,Arkansas,US
-TT,Trane Technologies plc,Industrials,85.78,389.86,0.14,Dublin,Ireland,non-US
-TTWO,"Take-Two Interactive Software, Inc.",Communication Services,37.69,201.58,-2.94,New York City,New York,US
-TWLO,Twilio Inc.,Technology,27.51,179.11,1.39,San Francisco,California,US
-TXN,Texas Instruments Incorporated,Technology,249.56,273.26,5.49,Dallas,Texas,US
-TXT,Textron Inc.,Industrials,13.15,76.49,-2.57,Providence,Rhode Island,US
-TYL,"Tyler Technologies, Inc.",Technology,16.51,402.98,1.18,Plano,Texas,US
-UAL,"United Airlines Holdings, Inc.",Industrials,34.0,104.75,-3.04,Chicago,Illinois,US
-UBER,"Uber Technologies, Inc.",Industrials,119.08,58.3,1.2,San Francisco,California,US
-ULTA,"Ulta Beauty, Inc.",Consumer Discretionary,26.44,618.48,3.22,Bolingbrook,Illinois,US
-UNH,UnitedHealth Group Incorporated,Health Care,304.18,338.88,0.33,Eden Prairie,Minnesota,US
-UNP,Union Pacific Corporation,Industrials,163.82,275.75,-1.35,Omaha,Nebraska,US
-UPS,"United Parcel Service, Inc.",Industrials,91.62,107.69,0.49,Sandy Springs,Georgia,US
-URI,"United Rentals, Inc.",Industrials,64.45,1035.36,0.9,Stamford,Connecticut,US
-USB,U.S. Bancorp,Financials,79.05,50.74,0.5,Minneapolis,Minnesota,US
-V,Visa Inc.,Financials,769.04,418.96,0.46,San Francisco,California,US
-VEEV,Veeva Systems Inc.,Health Care,43.12,266.35,1.28,Pleasanton,California,US
-VICI,VICI Properties Inc.,Real Estate,25.63,23.28,-2.55,New York City,New York,US
-VLO,Valero Energy Corporation,Energy,96.02,333.48,1.92,San Antonio,Texas,US
-VLTO,Veralto Corporation,Industrials,27.94,114.6,0.87,Waltham,Massachusetts,US
-VMC,Vulcan Materials Company,Materials,36.08,278.46,0.65,Birmingham,Alabama,US
-VMRK,Vivmark Residential,Real Estate,51.08,66.01,-0.45,Chicago,Illinois,US
-VRSK,"Verisk Analytics, Inc.",Industrials,26.92,206.86,-0.22,Jersey City,New Jersey,US
-VRSN,"VeriSign, Inc.",Technology,29.59,327.73,1.06,Reston,Virginia,US
-VRT,Vertiv Holdings Co,Industrials,69.74,181.13,7.67,Westerville,Ohio,US
-VRTX,Vertex Pharmaceuticals Incorporated,Health Care,131.03,516.94,-0.56,Boston,Massachusetts,US
-VST,Vistra Corp.,Utilities,43.73,130.27,0.66,Irving,Texas,US
-VTR,"Ventas, Inc.",Real Estate,45.6,88.31,0.54,Chicago,Illinois,US
-VTRS,Viatris Inc.,Health Care,22.15,19.29,1.47,Pittsburgh,Pennsylvania,US
-VYLR,Vylor Inc.,Materials,44.45,66.61,-1.52,,Unknown,
-VZ,Verizon Communications Inc.,Communication Services,198.72,47.83,0.06,New York City,New York,US
-WAB,Westinghouse Air Brake Technologies Corporation,Industrials,46.93,277.84,0.58,Pittsburgh,Pennsylvania,US
-WAT,Waters Corporation,Health Care,47.2,480.32,4.28,Milford,Massachusetts,US
-WDAY,"Workday, Inc.",Technology,38.63,160.31,-0.56,Pleasanton,California,US
-WDC,Western Digital Corporation,Technology,130.2,347.8,11.06,San Jose,California,US
-WEC,"WEC Energy Group, Inc.",Utilities,36.81,112.98,-0.64,Milwaukee,Wisconsin,US
-WELL,Welltower Inc.,Real Estate,182.46,253.16,0.71,Toledo,Ohio,US
-WFC,Wells Fargo & Company,Financials,222.85,74.24,1.38,San Francisco,California,US
-WM,"Waste Management, Inc.",Industrials,93.66,234.32,-0.83,Houston,Texas,US
-WMB,"The Williams Companies, Inc.",Energy,84.16,68.8,0.95,Tulsa,Oklahoma,US
-WMT,Walmart Inc.,Consumer Staples,947.53,119.43,-0.77,Bentonville,Arkansas,US
-WRB,W. R. Berkley Corporation,Financials,27.86,71.65,-1.54,Greenwich,Connecticut,US
-WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,21.47,182.3,3.37,San Francisco,California,US
-WST,"West Pharmaceutical Services, Inc.",Health Care,26.85,381.56,3.78,Exton,Pennsylvania,US
-WTW,Willis Towers Watson Public Limited Company,Financials,31.76,342.0,1.84,London,United Kingdom,non-US
-WY,Weyerhaeuser Company,Real Estate,13.9,19.28,-2.08,Seattle,Washington,US
-XEL,Xcel Energy Inc.,Utilities,47.91,76.7,-0.56,Minneapolis,Minnesota,US
-XOM,ExxonMobil Holdings Corporation,Energy,604.04,146.9,0.18,Irving,Texas,US
-XYL,Xylem Inc.,Industrials,21.2,90.79,-1.74,White Plains,New York,US
-XYZ,"Block, Inc.",Financials,43.99,72.76,0.8,,No fixed HQ (remote),
-YUM,"Yum! Brands, Inc.",Consumer Discretionary,45.02,164.99,-2.02,Louisville,Kentucky,US
-ZBH,"Zimmer Biomet Holdings, Inc.",Health Care,19.86,104.15,-0.5,Warsaw,Indiana,US
-ZBRA,Zebra Technologies Corporation,Technology,14.7,310.65,2.95,Lincolnshire,Illinois,US
-ZTS,Zoetis Inc.,Health Care,31.56,76.37,-1.61,Parsippany,New Jersey,US
+L,Loews Corporation,Financials,20.96,102.53,0.29,New York City,New York,US
+LDOS,"Leidos Holdings, Inc.",Industrials,16.91,134.74,1.0,Reston,Virginia,US
+LEN,Lennar Corporation,Consumer Discretionary,15.72,66.09,-5.49,Miami,Florida,US
+LH,Labcorp Holdings Inc.,Health Care,30.98,381.89,0.58,Burlington,North Carolina,US
+LHX,"L3Harris Technologies, Inc.",Industrials,48.04,257.97,0.6,Melbourne,Florida,US
+LII,Lennox International Inc.,Industrials,11.88,343.69,0.26,Richardson,Texas,US
+LIN,Linde plc,Materials,226.91,492.24,0.89,Guildford,United Kingdom,non-US
+LITE,Lumentum Holdings Inc.,Technology,63.35,699.42,10.94,San Jose,California,US
+LLY,Eli Lilly and Company,Health Care,1178.24,1325.0,-0.46,Indianapolis,Indiana,US
+LMT,Lockheed Martin Corporation,Industrials,134.46,582.65,0.75,Bethesda,Maryland,US
+LNT,Alliant Energy Corporation,Utilities,18.02,69.49,0.91,Madison,Wisconsin,US
+LOW,"Lowe's Companies, Inc.",Consumer Discretionary,120.98,215.64,0.06,Mooresville,North Carolina,US
+LRCX,Lam Research Corporation,Technology,249.84,199.65,7.99,Fremont,California,US
+LUV,Southwest Airlines Co.,Industrials,20.12,41.12,-0.27,Dallas,Texas,US
+LYB,LyondellBasell Industries N.V.,Materials,15.02,46.5,3.61,Rotterdam,Netherlands,non-US
+LYV,"Live Nation Entertainment, Inc.",Communication Services,43.82,188.12,-2.28,Beverly Hills,California,US
+MA,Mastercard Incorporated,Financials,565.7,645.77,0.49,Harrison,New York,US
+MAA,"Mid-America Apartment Communities, Inc.",Real Estate,14.02,117.86,0.49,Memphis,Tennessee,US
+MAR,"Marriott International, Inc.",Consumer Discretionary,103.84,398.22,0.62,Bethesda,Maryland,US
+MAS,Masco Corporation,Industrials,15.14,77.1,-0.03,Livonia,Michigan,US
+MCD,McDonald's Corporation,Consumer Discretionary,197.92,279.68,0.24,Chicago,Illinois,US
+MCHP,Microchip Technology Incorporated,Technology,34.53,63.6,7.25,Chandler,Arizona,US
+MCK,McKesson Corporation,Health Care,120.19,1030.89,-0.55,Irving,Texas,US
+MCO,Moody's Corporation,Financials,80.67,465.82,0.39,New York City,New York,US
+MDLZ,"Mondelez International, Inc.",Consumer Staples,79.93,62.62,0.05,Chicago,Illinois,US
+MDT,Medtronic plc,Health Care,114.32,93.39,-1.12,Galway,Ireland,non-US
+MET,"MetLife, Inc.",Financials,56.47,88.86,3.34,New York City,New York,US
+META,"Meta Platforms, Inc.",Communication Services,1796.03,703.8,3.82,Menlo Park,California,US
+MKC,"McCormick & Company, Incorporated",Consumer Staples,12.64,47.0,0.19,Hunt Valley,Maryland,US
+MLM,"Martin Marietta Materials, Inc.",Materials,38.15,537.23,-0.69,Raleigh,North Carolina,US
+MMM,3M Company,Industrials,93.86,181.65,1.68,Saint Paul,Minnesota,US
+MNST,Monster Beverage Corporation,Consumer Staples,85.83,43.81,-0.3,Corona,California,US
+MO,"Altria Group, Inc.",Consumer Staples,126.5,75.76,1.39,Richmond,Virginia,US
+MPC,Marathon Petroleum Corporation,Energy,99.13,353.0,3.68,Findlay,Ohio,US
+MPWR,"Monolithic Power Systems, Inc.",Technology,75.69,1539.97,11.38,Kirkland,Washington,US
+MRK,"Merck & Co., Inc.",Health Care,340.2,137.89,2.7,Kenilworth,New Jersey,US
+MRNA,"Moderna, Inc.",Health Care,96.64,242.05,9.61,Cambridge,Massachusetts,US
+MRSH,"Marsh & McLennan Companies, Inc.",Financials,97.78,205.65,-0.53,New York City,New York,US
+MRVL,"Marvell Technology, Inc.",Technology,154.95,176.69,11.02,Santa Clara,California,US
+MS,Morgan Stanley,Financials,262.61,167.8,3.99,New York City,New York,US
+MSCI,MSCI Inc.,Financials,45.83,630.51,-0.29,New York City,New York,US
+MSFT,Microsoft Corporation,Technology,3263.41,439.2,4.0,Redmond,Washington,US
+MSI,"Motorola Solutions, Inc.",Technology,91.52,552.97,1.98,Chicago,Illinois,US
+MTB,M&T Bank Corporation,Financials,27.02,187.96,1.59,Buffalo,New York,US
+MTD,Mettler-Toledo International Inc.,Health Care,33.28,1660.55,-0.14,Columbus,Ohio,US
+MU,"Micron Technology, Inc.",Technology,969.28,859.81,7.24,Boise,Idaho,US
+NDAQ,"Nasdaq, Inc.",Financials,61.74,110.45,1.08,New York City,New York,US
+NDSN,Nordson Corporation,Industrials,17.75,318.6,-2.15,Westlake,Ohio,US
+NEE,"NextEra Energy, Inc.",Utilities,169.65,81.33,1.55,Juno Beach,Florida,US
+NEM,Newmont Corporation,Materials,109.1,104.71,1.8,Denver,Colorado,US
+NFLX,"Netflix, Inc.",Communication Services,251.83,60.48,1.48,Los Gatos,California,US
+NI,NiSource Inc.,Utilities,20.41,42.55,2.04,Merrillville,Indiana,US
+NKE,"NIKE, Inc.",Consumer Discretionary,50.51,34.01,1.25,Washington County,Oregon,US
+NOC,Northrop Grumman Corporation,Industrials,77.67,546.71,0.43,West Falls Church,Virginia,US
+NOW,"ServiceNow, Inc.",Technology,81.82,79.14,4.26,Santa Clara,California,US
+NRG,"NRG Energy, Inc.",Utilities,22.31,106.11,2.23,Houston,Texas,US
+NSC,Norfolk Southern Corporation,Industrials,70.49,313.83,1.58,Atlanta,Georgia,US
+NTAP,"NetApp, Inc.",Technology,37.46,190.74,7.39,San Jose,California,US
+NTRS,Northern Trust Corporation,Financials,28.22,154.21,2.2,Chicago,Illinois,US
+NUE,Nucor Corporation,Materials,57.57,253.73,4.13,Charlotte,North Carolina,US
+NVDA,NVIDIA Corporation,Technology,3326.79,137.77,11.75,Santa Clara,California,US
+NVR,"NVR, Inc.",Consumer Discretionary,13.34,5015.57,1.94,Reston,Virginia,US
+NXPI,NXP Semiconductors N.V.,Technology,68.78,272.76,7.96,Eindhoven,Netherlands,non-US
+O,Realty Income Corporation,Real Estate,55.45,58.62,1.1,San Diego,California,US
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,34.77,167.68,3.24,Thomasville,North Carolina,US
+OKE,"ONEOK, Inc.",Energy,55.82,88.55,3.54,Tulsa,Oklahoma,US
+OMC,Omnicom Group Inc.,Communication Services,23.51,85.7,0.72,New York City,New York,US
+ON,ON Semiconductor Corporation,Technology,27.56,70.8,9.51,Phoenix,Arizona,US
+ORCL,Oracle Corporation,Technology,363.81,120.01,6.75,Austin,Texas,US
+ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary,70.46,87.1,1.36,Springfield,Missouri,US
+OTIS,Otis Worldwide Corporation,Industrials,26.0,68.31,-0.51,Farmington,Connecticut,US
+OXY,Occidental Petroleum Corporation,Energy,49.22,49.24,1.86,Houston,Texas,US
+P,"Everpure, Inc.",Technology,42.33,127.02,4.84,Santa Clara,California,US
+PANW,"Palo Alto Networks, Inc.",Technology,381.18,465.99,2.35,Santa Clara,California,US
+PAYX,"Paychex, Inc.",Industrials,38.39,107.84,0.66,Penfield,New York,US
+PCAR,PACCAR Inc,Industrials,54.36,103.26,0.18,Bellevue,Washington,US
+PCG,PG&E Corporation,Utilities,32.46,14.74,2.15,Oakland,California,US
+PEG,Public Service Enterprise Group Incorporated,Utilities,36.25,72.73,1.2,Newark,New Jersey,US
+PEP,"PepsiCo, Inc.",Consumer Staples,185.97,136.47,0.27,Purchase,New York,US
+PFE,Pfizer Inc.,Health Care,148.25,26.01,2.0,New York City,New York,US
+PFG,"Principal Financial Group, Inc.",Financials,20.27,94.64,2.41,Des Moines,Iowa,US
+PG,The Procter & Gamble Company,Consumer Staples,399.27,171.9,-0.51,Cincinnati,Ohio,US
+PGR,The Progressive Corporation,Financials,130.85,225.81,1.18,Mayfield Village,Ohio,US
+PH,Parker-Hannifin Corporation,Industrials,117.12,928.69,1.8,Cleveland,Ohio,US
+PHM,"PulteGroup, Inc.",Consumer Discretionary,21.58,115.14,0.38,Atlanta,Georgia,US
+PKG,Packaging Corporation of America,Materials,20.45,230.88,-0.64,Lake Forest,Illinois,US
+PLD,"Prologis, Inc.",Real Estate,125.14,129.06,2.71,San Francisco,California,US
+PLTR,Palantir Technologies Inc.,Technology,468.11,194.8,6.47,Aventura,Florida,US
+PM,Philip Morris International Inc.,Consumer Staples,278.86,178.92,1.02,New York City,New York,US
+PNC,"The PNC Financial Services Group, Inc.",Financials,77.86,196.01,2.37,Pittsburgh,Pennsylvania,US
+PNW,Pinnacle West Capital Corporation,Utilities,11.97,98.76,0.05,Phoenix,Arizona,US
+PPG,"PPG Industries, Inc.",Materials,25.34,113.99,0.7,Pittsburgh,Pennsylvania,US
+PPL,PPL Corporation,Utilities,24.68,32.8,1.14,Allentown,Pennsylvania,US
+PRU,"Prudential Financial, Inc.",Financials,36.79,106.56,2.39,Newark,New Jersey,US
+PSA,Public Storage,Real Estate,62.78,323.3,0.08,Glendale,California,US
+PSX,Phillips 66,Energy,96.34,241.44,2.75,Houston,Texas,US
+PTC,PTC Inc.,Technology,21.34,196.69,0.1,Boston,Massachusetts,US
+PWR,"Quanta Services, Inc.",Industrials,98.1,652.51,7.67,Houston,Texas,US
+PYPL,"PayPal Holdings, Inc.",Financials,46.4,54.24,1.06,San Jose,California,US
+Q,"Qnity Electronics, Inc.",Technology,24.31,116.21,5.54,Wilmington,Delaware,US
+QCOM,QUALCOMM Incorporated,Technology,179.4,168.01,6.87,San Diego,California,US
+RCL,Royal Caribbean Cruises Ltd.,Consumer Discretionary,82.13,307.08,0.3,Miami,Florida,US
+RDDT,"Reddit, Inc.",Communication Services,19.34,100.53,2.75,San Francisco,California,US
+REG,Regency Centers Corporation,Real Estate,13.62,73.01,0.41,Jacksonville,Florida,US
+REGN,"Regeneron Pharmaceuticals, Inc.",Health Care,102.22,1023.72,0.12,Tarrytown,New York,US
+RF,Regions Financial Corporation,Financials,20.33,23.92,1.66,Birmingham,Alabama,US
+RJF,"Raymond James Financial, Inc.",Financials,28.83,149.87,1.72,St. Petersburg,Florida,US
+RL,Ralph Lauren Corporation,Consumer Discretionary,22.4,375.99,-1.92,New York City,New York,US
+RMD,ResMed Inc.,Health Care,33.35,237.1,-0.13,San Diego,California,US
+ROK,"Rockwell Automation, Inc.",Industrials,43.28,389.72,2.47,Milwaukee,Wisconsin,US
+ROP,"Roper Technologies, Inc.",Technology,44.05,445.42,0.02,Sarasota,Florida,US
+ROST,"Ross Stores, Inc.",Consumer Discretionary,63.32,198.21,0.11,Dublin,California,US
+RSG,"Republic Services, Inc.",Industrials,73.76,240.87,-0.29,Phoenix,Arizona,US
+RTX,RTX Corporation,Industrials,264.96,196.59,-0.01,Waltham,Massachusetts,US
+RVTY,"Revvity, Inc.",Health Care,17.59,157.59,0.92,Waltham,Massachusetts,US
+SBAC,SBA Communications Corporation,Real Estate,19.52,184.0,-0.02,Boca Raton,Florida,US
+SBUX,Starbucks Corporation,Consumer Discretionary,117.15,102.78,2.16,Seattle,Washington,US
+SCHW,The Charles Schwab Corporation,Financials,159.03,91.96,2.73,Westlake,Texas,US
+SHW,The Sherwin-Williams Company,Materials,81.2,336.5,0.46,Cleveland,Ohio,US
+SJM,The J. M. Smucker Company,Consumer Staples,13.22,123.8,-0.43,Orrville,Ohio,US
+SLB,SLB N.V.,Energy,64.43,43.41,3.6,Houston,Texas,US
+SMCI,"Super Micro Computer, Inc.",Technology,16.71,25.44,10.42,San Jose,California,US
+SNA,Snap-on Incorporated,Industrials,17.55,339.24,1.22,Kenosha,Wisconsin,US
+SNDK,Sandisk Corporation,Technology,14.14,96.55,4.93,Milpitas,California,US
+SNPS,"Synopsys, Inc.",Technology,90.89,474.32,5.14,Sunnyvale,California,US
+SO,The Southern Company,Utilities,105.49,91.7,1.06,Atlanta,Georgia,US
+SOLV,Solventum Corporation,Health Care,14.74,86.62,-0.28,Saint Paul,Minnesota,US
+SPG,"Simon Property Group, Inc.",Real Estate,84.2,221.94,1.44,Indianapolis,Indiana,US
+SPGI,S&P Global Inc.,Financials,133.82,453.98,1.29,New York City,New York,US
+SRE,Sempra,Utilities,51.49,78.74,1.76,San Diego,California,US
+STE,STERIS plc,Health Care,24.1,247.18,-1.08,Dublin,Ireland,non-US
+STLD,"Steel Dynamics, Inc.",Materials,29.35,204.81,-2.09,Fort Wayne,Indiana,US
+STT,State Street Corporation,Financials,42.21,154.72,2.69,Boston,Massachusetts,US
+STX,Seagate Technology Holdings plc,Technology,143.44,630.78,11.14,Dublin,Ireland,non-US
+STZ,"Constellation Brands, Inc.",Consumer Staples,22.97,135.74,-1.58,Rochester,New York,US
+SW,Smurfit Westrock Plc,Materials,19.69,37.58,0.32,Dublin,Ireland,non-US
+SWK,"Stanley Black & Decker, Inc.",Industrials,14.75,97.67,1.07,New Britain,Connecticut,US
+SWKS,"Skyworks Solutions, Inc.",Technology,11.84,78.69,-0.29,Irvine,California,US
+SYF,Synchrony Financial,Financials,20.11,61.82,2.93,Stamford,Connecticut,US
+SYK,Stryker Corporation,Health Care,111.57,290.88,-0.11,Kalamazoo,Michigan,US
+SYY,Sysco Corporation,Consumer Staples,37.31,75.84,0.22,Houston,Texas,US
+T,AT&T Inc.,Communication Services,155.96,22.76,1.47,Dallas,Texas,US
+TDG,TransDigm Group Incorporated,Industrials,69.2,1251.89,1.28,Cleveland,Ohio,US
+TDY,Teledyne Technologies Incorporated,Technology,30.53,658.51,2.23,Thousand Oaks,California,US
+TEL,TE Connectivity plc,Technology,60.64,209.45,2.59,Galway,Ireland,non-US
+TER,"Teradyne, Inc.",Technology,39.9,255.2,7.37,North Reading,Massachusetts,US
+TFC,Truist Financial Corporation,Financials,50.19,41.88,2.62,Charlotte,North Carolina,US
+TGT,Target Corporation,Consumer Staples,74.14,163.19,0.51,Minneapolis,Minnesota,US
+TJX,"The TJX Companies, Inc.",Consumer Discretionary,152.68,138.8,-0.73,Framingham,Massachusetts,US
+TMO,Thermo Fisher Scientific Inc.,Health Care,263.27,712.05,1.95,Waltham,Massachusetts,US
+TMUS,"T-Mobile US, Inc.",Communication Services,167.85,156.48,1.56,Bellevue,Washington,US
+TPL,Texas Pacific Land Corporation,Energy,18.94,274.58,5.41,Dallas,Texas,US
+TPR,"Tapestry, Inc.",Consumer Discretionary,23.57,118.81,-0.18,New York City,New York,US
+TRGP,Targa Resources Corp.,Energy,64.1,298.92,2.9,Houston,Texas,US
+TRMB,Trimble Inc.,Technology,13.14,56.39,1.64,Westminster,Colorado,US
+TROW,"T. Rowe Price Group, Inc.",Financials,20.01,93.82,1.87,Baltimore,Maryland,US
+TRV,"The Travelers Companies, Inc.",Financials,77.37,377.51,1.49,New York City,New York,US
+TSCO,Tractor Supply Company,Consumer Discretionary,18.6,35.7,3.33,Brentwood,Tennessee,US
+TSLA,"Tesla, Inc.",Consumer Discretionary,1488.67,376.03,3.43,Austin,Texas,US
+TSN,"Tyson Foods, Inc.",Consumer Staples,21.87,62.32,-1.59,Springdale,Arkansas,US
+TT,Trane Technologies plc,Industrials,85.76,389.8,-0.02,Dublin,Ireland,non-US
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,38.42,205.49,1.94,New York City,New York,US
+TWLO,Twilio Inc.,Technology,27.21,177.18,-1.08,San Francisco,California,US
+TXN,Texas Instruments Incorporated,Technology,265.65,290.88,6.45,Dallas,Texas,US
+TXT,Textron Inc.,Industrials,13.4,77.91,1.86,Providence,Rhode Island,US
+TYL,"Tyler Technologies, Inc.",Technology,16.38,400.01,-0.74,Plano,Texas,US
+UAL,"United Airlines Holdings, Inc.",Industrials,34.15,105.2,0.43,Chicago,Illinois,US
+UBER,"Uber Technologies, Inc.",Industrials,120.37,58.93,1.08,San Francisco,California,US
+ULTA,"Ulta Beauty, Inc.",Consumer Discretionary,26.51,620.21,0.28,Bolingbrook,Illinois,US
+UNH,UnitedHealth Group Incorporated,Health Care,313.41,349.16,3.03,Eden Prairie,Minnesota,US
+UNP,Union Pacific Corporation,Industrials,165.62,278.78,1.1,Omaha,Nebraska,US
+UPS,"United Parcel Service, Inc.",Industrials,92.87,109.16,1.37,Sandy Springs,Georgia,US
+URI,"United Rentals, Inc.",Industrials,66.73,1071.95,3.53,Stamford,Connecticut,US
+USB,U.S. Bancorp,Financials,80.75,51.83,2.15,Minneapolis,Minnesota,US
+V,Visa Inc.,Financials,777.63,423.64,1.12,San Francisco,California,US
+VEEV,Veeva Systems Inc.,Health Care,42.97,265.42,-0.35,Pleasanton,California,US
+VICI,VICI Properties Inc.,Real Estate,25.99,23.6,1.37,New York City,New York,US
+VLO,Valero Energy Corporation,Energy,100.05,347.49,4.2,San Antonio,Texas,US
+VLTO,Veralto Corporation,Industrials,28.07,115.14,0.47,Waltham,Massachusetts,US
+VMC,Vulcan Materials Company,Materials,35.94,277.35,-0.4,Birmingham,Alabama,US
+VMRK,Vivmark Residential,Real Estate,51.27,66.26,0.38,Chicago,Illinois,US
+VRSK,"Verisk Analytics, Inc.",Industrials,26.66,204.88,-0.96,Jersey City,New Jersey,US
+VRSN,"VeriSign, Inc.",Technology,29.24,323.93,-1.16,Reston,Virginia,US
+VRT,Vertiv Holdings Co,Industrials,73.28,190.33,5.08,Westerville,Ohio,US
+VRTX,Vertex Pharmaceuticals Incorporated,Health Care,133.92,528.35,2.21,Boston,Massachusetts,US
+VST,Vistra Corp.,Utilities,45.48,135.5,4.01,Irving,Texas,US
+VTR,"Ventas, Inc.",Real Estate,46.29,89.64,1.51,Chicago,Illinois,US
+VTRS,Viatris Inc.,Health Care,22.51,19.6,1.61,Pittsburgh,Pennsylvania,US
+VYLR,Vylor Inc.,Materials,44.93,67.33,1.08,,Unknown,
+VZ,Verizon Communications Inc.,Communication Services,201.38,48.47,1.34,New York City,New York,US
+WAB,Westinghouse Air Brake Technologies Corporation,Industrials,47.79,282.92,1.83,Pittsburgh,Pennsylvania,US
+WAT,Waters Corporation,Health Care,47.6,484.42,0.85,Milford,Massachusetts,US
+WDAY,"Workday, Inc.",Technology,39.16,162.49,1.36,Pleasanton,California,US
+WDC,Western Digital Corporation,Technology,142.26,380.03,9.27,San Jose,California,US
+WEC,"WEC Energy Group, Inc.",Utilities,37.19,114.16,1.04,Milwaukee,Wisconsin,US
+WELL,Welltower Inc.,Real Estate,183.39,254.45,0.51,Toledo,Ohio,US
+WFC,Wells Fargo & Company,Financials,230.98,76.95,3.65,San Francisco,California,US
+WM,"Waste Management, Inc.",Industrials,94.02,235.2,0.38,Houston,Texas,US
+WMB,"The Williams Companies, Inc.",Energy,86.08,70.37,2.28,Tulsa,Oklahoma,US
+WMT,Walmart Inc.,Consumer Staples,953.01,120.12,0.58,Bentonville,Arkansas,US
+WRB,W. R. Berkley Corporation,Financials,27.88,71.68,0.04,Greenwich,Connecticut,US
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,21.24,180.3,-1.1,San Francisco,California,US
+WST,"West Pharmaceutical Services, Inc.",Health Care,26.38,374.91,-1.74,Exton,Pennsylvania,US
+WTW,Willis Towers Watson Public Limited Company,Financials,31.78,342.2,0.06,London,United Kingdom,non-US
+WY,Weyerhaeuser Company,Real Estate,13.79,19.13,-0.78,Seattle,Washington,US
+XEL,Xcel Energy Inc.,Utilities,48.45,77.56,1.12,Minneapolis,Minnesota,US
+XOM,ExxonMobil Holdings Corporation,Energy,617.32,150.13,2.2,Irving,Texas,US
+XYL,Xylem Inc.,Industrials,22.11,94.69,4.3,White Plains,New York,US
+XYZ,"Block, Inc.",Financials,44.46,73.54,1.07,,No fixed HQ (remote),
+YUM,"Yum! Brands, Inc.",Consumer Discretionary,44.73,163.93,-0.64,Louisville,Kentucky,US
+ZBH,"Zimmer Biomet Holdings, Inc.",Health Care,19.86,104.14,-0.01,Warsaw,Indiana,US
+ZBRA,Zebra Technologies Corporation,Technology,15.29,323.18,4.03,Lincolnshire,Illinois,US
+ZTS,Zoetis Inc.,Health Care,32.52,78.7,3.05,Parsippany,New Jersey,US
