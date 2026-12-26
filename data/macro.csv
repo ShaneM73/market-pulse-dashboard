@@ -3,10 +3,10 @@ metric,value,unit,change,note
 30-year Treasury yield,5.43,%,+1 bp,as of 2026-12-24
 13-week T-bill yield,4.33,%,-1 bp,as of 2026-12-24
 VIX,14.82,,-5.48%,as of 2026-12-24
-Brent crude,88.22,$/bbl,-2.68%,as of 2026-12-24
+Brent crude,90.8,$/bbl,+0.17%,as of 2026-12-24
 WTI crude,80.93,$/bbl,-0.44%,as of 2026-12-24
 Gold (front month),3646.7,$/oz,+0.78%,as of 2026-12-24
-Bitcoin,49415.99,$,+5.14%,as of 2026-12-24
+Bitcoin,49965.36,$,+1.58%,as of 2026-12-25
 Dollar index (DXY),106.06,,-0.29%,as of 2026-12-24
 S&P 500 distance from record,-4.96,%,,"52-week closing high 7,818.93"
 Fed funds target (upper),4.00,%,,Hiked Sep 16 to 3.75-4.00%
