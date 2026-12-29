@@ -1,101 +1,101 @@
 ticker,name,sector,cap_b,price,chg_pct,hq_city,hq_state,hq_country
-AAPL,Apple Inc.,Technology,5044.52,345.67,0.95,Cupertino,California,US
-ABNB,"Airbnb, Inc.",Consumer Discretionary,108.85,184.62,0.56,San Francisco,California,US
-ADBE,Adobe Inc.,Technology,81.46,209.3,2.07,San Jose,California,US
-ADI,"Analog Devices, Inc.",Technology,174.11,359.32,-0.91,Wilmington,Massachusetts,US
-ADP,"Automatic Data Processing, Inc.",Industrials,125.85,317.59,1.63,Roseland,New Jersey,US
-ADSK,"Autodesk, Inc.",Technology,45.7,218.67,1.33,San Francisco,California,US
-AEP,"American Electric Power Company, Inc.",Utilities,68.99,126.73,1.01,Columbus,Ohio,US
-ALAB,Astera Labs,Technology,35.92,207.05,-2.32,Santa Clara,California,US
-ALNY,Alnylam Pharmaceuticals,Health Care,23.02,172.0,-0.43,Cambridge,Massachusetts,US
-AMAT,"Applied Materials, Inc.",Technology,236.11,297.52,-1.52,Santa Clara,California,US
-AMD,"Advanced Micro Devices, Inc.",Technology,785.38,481.1,-1.34,Santa Clara,California,US
-AMGN,Amgen Inc.,Health Care,257.58,476.44,0.54,Thousand Oaks,California,US
-AMZN,"Amazon.com, Inc.",Consumer Discretionary,2957.71,274.21,0.35,Seattle,Washington,US
-APP,AppLovin Corporation,Communication Services,169.21,505.65,1.84,Palo Alto,California,US
-ARM,Arm Holdings,Technology,197.37,184.79,-1.5,Cambridge,United Kingdom,non-US
-ASML,ASML Holding,Technology,516.28,1344.54,-1.5,Veldhoven,Netherlands,non-US
-AVGO,Broadcom Inc.,Technology,1898.73,398.38,-0.32,Palo Alto,California,US
-AXON,"Axon Enterprise, Inc.",Industrials,35.79,440.53,3.92,Scottsdale,Arizona,US
-BKNG,Booking Holdings Inc.,Consumer Discretionary,114.96,153.0,1.18,Norwalk,Connecticut,US
-BKR,Baker Hughes Company,Energy,48.46,48.82,1.12,Houston,Texas,US
-CCEP,Coca-Cola Europacific Partners,Consumer Staples,51.45,116.32,0.43,London,United Kingdom,non-US
-CDNS,"Cadence Design Systems, Inc.",Technology,77.01,279.62,0.34,San Jose,California,US
-CEG,Constellation Energy Corporation,Utilities,99.44,280.65,-0.36,Baltimore,Maryland,US
-CMCSA,Comcast Corporation,Communication Services,97.09,27.36,0.96,Philadelphia,Pennsylvania,US
-COST,Costco Wholesale Corporation,Consumer Staples,466.09,1051.81,0.5,Issaquah,Washington,US
-CPRT,"Copart, Inc.",Industrials,31.62,34.14,0.92,Dallas,Texas,US
-CRWD,"CrowdStrike Holdings, Inc.",Technology,266.42,259.64,1.0,Austin,Texas,US
-CRWV,CoreWeave,Technology,31.47,57.05,2.35,Livingston,New Jersey,US
-CSCO,"Cisco Systems, Inc.",Technology,525.27,133.23,1.63,San Jose,California,US
-CSX,CSX Corporation,Industrials,91.71,49.51,0.86,Jacksonville,Florida,US
-CTAS,Cintas Corporation,Industrials,90.66,228.32,1.42,Mason,Ohio,US
-DASH,"DoorDash, Inc.",Consumer Discretionary,76.84,177.34,1.6,San Francisco,California,US
-DDOG,"Datadog, Inc.",Technology,70.68,196.83,0.84,New York City,New York,US
-DXCM,"DexCom, Inc.",Health Care,30.8,81.62,1.32,San Diego,California,US
-EXC,Exelon Corporation,Utilities,45.47,44.05,0.82,Chicago,Illinois,US
-FANG,"Diamondback Energy, Inc.",Energy,48.99,174.95,1.61,Midland,Texas,US
-FAST,Fastenal Company,Industrials,60.15,52.43,0.71,Winona,Minnesota,US
-FER,Ferrovial,Industrials,46.06,62.63,0.45,Amsterdam,Netherlands,non-US
-FTNT,"Fortinet, Inc.",Technology,148.31,202.14,1.37,Sunnyvale,California,US
-GEHC,GE HealthCare Technologies Inc.,Health Care,35.97,79.63,0.72,Chicago,Illinois,US
-GILD,"Gilead Sciences, Inc.",Health Care,202.52,163.33,0.84,Foster City,California,US
-GOOGL,Alphabet Inc.,Communication Services,3578.69,292.91,1.21,Mountain View,California,US
-HON,Honeywell International Inc.,Industrials,74.32,234.48,1.15,Charlotte,North Carolina,US
-HONA,Honeywell Aerospace Inc.,Industrials,55.15,174.0,0.41,Phoenix,Arizona,US
-IDXX,"IDEXX Laboratories, Inc.",Health Care,57.67,732.14,1.06,Westbrook,Maine,US
-INTC,Intel Corporation,Technology,299.88,57.07,-1.6,Santa Clara,California,US
-INTU,Intuit Inc.,Technology,76.01,284.41,1.94,Mountain View,California,US
-ISRG,"Intuitive Surgical, Inc.",Health Care,154.84,438.28,0.52,Sunnyvale,California,US
-KDP,Keurig Dr Pepper Inc.,Consumer Staples,45.47,33.41,0.75,Burlington,Massachusetts,US
-KLAC,KLA Corporation,Technology,180.88,138.6,-1.4,Milpitas,California,US
-LIN,Linde plc,Materials,234.29,508.25,0.7,Guildford,United Kingdom,non-US
-LITE,Lumentum Holdings Inc.,Technology,57.28,632.33,-1.81,San Jose,California,US
-LRCX,Lam Research Corporation,Technology,224.06,179.05,-1.23,Fremont,California,US
-MAR,"Marriott International, Inc.",Consumer Discretionary,105.21,403.45,1.1,Bethesda,Maryland,US
-MCHP,Microchip Technology Incorporated,Technology,36.54,67.3,0.67,Chandler,Arizona,US
-MDLZ,"Mondelez International, Inc.",Consumer Staples,81.55,63.89,0.98,Chicago,Illinois,US
-MELI,MercadoLibre,Consumer Discretionary,77.56,1529.8,0.82,Montevideo,Uruguay,non-US
-META,"Meta Platforms, Inc.",Communication Services,1880.47,736.89,0.91,Menlo Park,California,US
-MNST,Monster Beverage Corporation,Consumer Staples,87.22,44.52,0.27,Corona,California,US
-MPWR,"Monolithic Power Systems, Inc.",Technology,70.54,1435.27,-0.99,Kirkland,Washington,US
-MRNA,"Moderna, Inc.",Health Care,100.16,250.86,-0.5,Cambridge,Massachusetts,US
-MRVL,"Marvell Technology, Inc.",Technology,140.85,160.61,-2.41,Santa Clara,California,US
-MSFT,Microsoft Corporation,Technology,3467.22,466.63,1.4,Redmond,Washington,US
-MSTR,Strategy,Technology,25.32,65.9,7.31,Tysons Corner,Virginia,US
-MU,"Micron Technology, Inc.",Technology,856.98,760.19,-1.41,Boise,Idaho,US
-NBIS,Nebius Group,Communication Services,26.09,95.17,-0.15,Amsterdam,Netherlands,non-US
-NFLX,"Netflix, Inc.",Communication Services,273.11,65.59,1.3,Los Gatos,California,US
-NVDA,NVIDIA Corporation,Technology,3424.83,141.83,0.72,Santa Clara,California,US
-NXPI,NXP Semiconductors N.V.,Technology,67.46,267.52,-0.82,Eindhoven,Netherlands,non-US
-ODFL,"Old Dominion Freight Line, Inc.",Industrials,35.71,172.2,0.1,Thomasville,North Carolina,US
-ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary,72.54,89.67,1.15,Springfield,Missouri,US
-PANW,"Palo Alto Networks, Inc.",Technology,409.78,500.95,0.88,Santa Clara,California,US
-PAYX,"Paychex, Inc.",Industrials,40.2,112.92,1.91,Penfield,New York,US
-PCAR,PACCAR Inc,Industrials,56.6,107.53,1.18,Bellevue,Washington,US
-PDD,PDD Holdings,Consumer Discretionary,128.29,90.13,0.28,Dublin,Ireland,non-US
-PEP,"PepsiCo, Inc.",Consumer Staples,193.41,141.93,1.6,Purchase,New York,US
-PLTR,Palantir Technologies Inc.,Technology,500.21,208.16,0.16,Aventura,Florida,US
-PYPL,"PayPal Holdings, Inc.",Financials,48.9,57.17,1.33,San Jose,California,US
-QCOM,QUALCOMM Incorporated,Technology,176.04,164.86,0.41,San Diego,California,US
-REGN,"Regeneron Pharmaceuticals, Inc.",Health Care,104.79,1049.51,0.59,Tarrytown,New York,US
-RKLB,Rocket Lab,Industrials,33.78,56.44,-1.66,Long Beach,California,US
-ROP,"Roper Technologies, Inc.",Technology,44.72,452.13,1.23,Sarasota,Florida,US
-ROST,"Ross Stores, Inc.",Consumer Discretionary,61.89,193.74,-1.23,Dublin,California,US
-SBUX,Starbucks Corporation,Consumer Discretionary,121.57,106.66,1.2,Seattle,Washington,US
-SHOP,Shopify,Technology,231.58,179.99,0.85,Ottawa,Canada,non-US
-SNDK,Sandisk Corporation,Technology,12.81,87.46,0.17,Milpitas,California,US
-SNPS,"Synopsys, Inc.",Technology,81.58,425.73,0.79,Sunnyvale,California,US
-SPCX,Space Exploration Technologies,Industrials,2103.6,155.15,0.15,Starbase,Texas,US
-STX,Seagate Technology Holdings plc,Technology,136.67,601.03,-0.84,Dublin,Ireland,non-US
-TER,"Teradyne, Inc.",Technology,34.45,220.35,-2.67,North Reading,Massachusetts,US
-TMUS,"T-Mobile US, Inc.",Communication Services,185.45,172.89,2.01,Bellevue,Washington,US
-TRI,Thomson Reuters,Industrials,44.23,102.19,1.32,Toronto,Canada,non-US
-TSLA,"Tesla, Inc.",Consumer Discretionary,1557.91,393.52,-0.13,Austin,Texas,US
-TTWO,"Take-Two Interactive Software, Inc.",Communication Services,39.5,211.25,-0.02,New York City,New York,US
-TXN,Texas Instruments Incorporated,Technology,268.22,293.69,-0.0,Dallas,Texas,US
-VRTX,Vertex Pharmaceuticals Incorporated,Health Care,133.18,525.41,0.59,Boston,Massachusetts,US
-WDAY,"Workday, Inc.",Technology,40.25,167.04,2.62,Pleasanton,California,US
-WDC,Western Digital Corporation,Technology,134.68,359.77,-0.79,San Jose,California,US
-WMT,Walmart Inc.,Consumer Staples,989.42,124.71,1.1,Bentonville,Arkansas,US
-XEL,Xcel Energy Inc.,Utilities,50.11,80.22,1.03,Minneapolis,Minnesota,US
+AAPL,Apple Inc.,Technology,5016.64,343.76,-0.55,Cupertino,California,US
+ABNB,"Airbnb, Inc.",Consumer Discretionary,107.57,182.44,-1.18,San Francisco,California,US
+ADBE,Adobe Inc.,Technology,80.66,207.25,-0.98,San Jose,California,US
+ADI,"Analog Devices, Inc.",Technology,175.62,362.43,0.87,Wilmington,Massachusetts,US
+ADP,"Automatic Data Processing, Inc.",Industrials,126.51,319.25,0.52,Roseland,New Jersey,US
+ADSK,"Autodesk, Inc.",Technology,45.33,216.89,-0.81,San Francisco,California,US
+AEP,"American Electric Power Company, Inc.",Utilities,69.08,126.9,0.13,Columbus,Ohio,US
+ALAB,Astera Labs,Technology,36.23,208.85,0.87,Santa Clara,California,US
+ALNY,Alnylam Pharmaceuticals,Health Care,23.28,174.0,1.16,Cambridge,Massachusetts,US
+AMAT,"Applied Materials, Inc.",Technology,241.24,303.99,2.17,Santa Clara,California,US
+AMD,"Advanced Micro Devices, Inc.",Technology,790.33,484.13,0.63,Santa Clara,California,US
+AMGN,Amgen Inc.,Health Care,256.71,474.83,-0.34,Thousand Oaks,California,US
+AMZN,"Amazon.com, Inc.",Consumer Discretionary,2955.88,274.04,-0.06,Seattle,Washington,US
+APP,AppLovin Corporation,Communication Services,167.01,499.06,-1.3,Palo Alto,California,US
+ARM,Arm Holdings,Technology,199.86,187.12,1.26,Cambridge,United Kingdom,non-US
+ASML,ASML Holding,Technology,538.38,1402.11,4.28,Veldhoven,Netherlands,non-US
+AVGO,Broadcom Inc.,Technology,1926.09,404.12,1.44,Palo Alto,California,US
+AXON,"Axon Enterprise, Inc.",Industrials,35.1,432.0,-1.94,Scottsdale,Arizona,US
+BKNG,Booking Holdings Inc.,Consumer Discretionary,113.89,151.58,-0.93,Norwalk,Connecticut,US
+BKR,Baker Hughes Company,Energy,48.33,48.69,-0.27,Houston,Texas,US
+CCEP,Coca-Cola Europacific Partners,Consumer Staples,51.58,116.6,0.24,London,United Kingdom,non-US
+CDNS,"Cadence Design Systems, Inc.",Technology,76.68,278.42,-0.43,San Jose,California,US
+CEG,Constellation Energy Corporation,Utilities,97.46,275.06,-1.99,Baltimore,Maryland,US
+CMCSA,Comcast Corporation,Communication Services,97.69,27.53,0.62,Philadelphia,Pennsylvania,US
+COST,Costco Wholesale Corporation,Consumer Staples,466.65,1053.08,0.12,Issaquah,Washington,US
+CPRT,"Copart, Inc.",Industrials,31.45,33.96,-0.53,Dallas,Texas,US
+CRWD,"CrowdStrike Holdings, Inc.",Technology,266.05,259.28,-0.14,Austin,Texas,US
+CRWV,CoreWeave,Technology,31.88,57.79,1.3,Livingston,New Jersey,US
+CSCO,"Cisco Systems, Inc.",Technology,521.21,132.2,-0.77,San Jose,California,US
+CSX,CSX Corporation,Industrials,92.28,49.82,0.63,Jacksonville,Florida,US
+CTAS,Cintas Corporation,Industrials,91.13,229.5,0.52,Mason,Ohio,US
+DASH,"DoorDash, Inc.",Consumer Discretionary,75.92,175.22,-1.2,San Francisco,California,US
+DDOG,"Datadog, Inc.",Technology,69.85,194.53,-1.17,New York City,New York,US
+DXCM,"DexCom, Inc.",Health Care,30.86,81.76,0.17,San Diego,California,US
+EXC,Exelon Corporation,Utilities,45.59,44.16,0.25,Chicago,Illinois,US
+FANG,"Diamondback Energy, Inc.",Energy,49.01,175.01,0.03,Midland,Texas,US
+FAST,Fastenal Company,Industrials,60.25,52.52,0.17,Winona,Minnesota,US
+FER,Ferrovial,Industrials,45.99,62.53,-0.16,Amsterdam,Netherlands,non-US
+FTNT,"Fortinet, Inc.",Technology,148.79,202.79,0.32,Sunnyvale,California,US
+GEHC,GE HealthCare Technologies Inc.,Health Care,36.31,80.4,0.97,Chicago,Illinois,US
+GILD,"Gilead Sciences, Inc.",Health Care,205.34,165.6,1.39,Foster City,California,US
+GOOGL,Alphabet Inc.,Communication Services,3545.09,290.16,-0.94,Mountain View,California,US
+HON,Honeywell International Inc.,Industrials,74.45,234.9,0.18,Charlotte,North Carolina,US
+HONA,Honeywell Aerospace Inc.,Industrials,55.25,174.31,0.18,Phoenix,Arizona,US
+IDXX,"IDEXX Laboratories, Inc.",Health Care,57.51,730.1,-0.28,Westbrook,Maine,US
+INTC,Intel Corporation,Technology,307.07,58.44,2.4,Santa Clara,California,US
+INTU,Intuit Inc.,Technology,74.81,279.92,-1.58,Mountain View,California,US
+ISRG,"Intuitive Surgical, Inc.",Health Care,154.18,436.4,-0.43,Sunnyvale,California,US
+KDP,Keurig Dr Pepper Inc.,Consumer Staples,45.39,33.35,-0.18,Burlington,Massachusetts,US
+KLAC,KLA Corporation,Technology,185.0,141.76,2.28,Milpitas,California,US
+LIN,Linde plc,Materials,235.22,510.27,0.4,Guildford,United Kingdom,non-US
+LITE,Lumentum Holdings Inc.,Technology,57.39,633.54,0.19,San Jose,California,US
+LRCX,Lam Research Corporation,Technology,232.67,185.93,3.84,Fremont,California,US
+MAR,"Marriott International, Inc.",Consumer Discretionary,105.9,406.12,0.66,Bethesda,Maryland,US
+MCHP,Microchip Technology Incorporated,Technology,36.94,68.04,1.1,Chandler,Arizona,US
+MDLZ,"Mondelez International, Inc.",Consumer Staples,82.1,64.32,0.67,Chicago,Illinois,US
+MELI,MercadoLibre,Consumer Discretionary,76.84,1515.59,-0.93,Montevideo,Uruguay,non-US
+META,"Meta Platforms, Inc.",Communication Services,1860.62,729.11,-1.06,Menlo Park,California,US
+MNST,Monster Beverage Corporation,Consumer Staples,86.88,44.35,-0.38,Corona,California,US
+MPWR,"Monolithic Power Systems, Inc.",Technology,71.01,1444.68,0.66,Kirkland,Washington,US
+MRNA,"Moderna, Inc.",Health Care,93.75,234.82,-6.39,Cambridge,Massachusetts,US
+MRVL,"Marvell Technology, Inc.",Technology,141.99,161.91,0.81,Santa Clara,California,US
+MSFT,Microsoft Corporation,Technology,3445.67,463.73,-0.62,Redmond,Washington,US
+MSTR,Strategy,Technology,24.44,63.6,-3.49,Tysons Corner,Virginia,US
+MU,"Micron Technology, Inc.",Technology,841.27,746.26,-1.83,Boise,Idaho,US
+NBIS,Nebius Group,Communication Services,25.73,93.86,-1.38,Amsterdam,Netherlands,non-US
+NFLX,"Netflix, Inc.",Communication Services,268.99,64.6,-1.51,Los Gatos,California,US
+NVDA,NVIDIA Corporation,Technology,3425.31,141.85,0.01,Santa Clara,California,US
+NXPI,NXP Semiconductors N.V.,Technology,68.57,271.95,1.66,Eindhoven,Netherlands,non-US
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,35.79,172.61,0.24,Thomasville,North Carolina,US
+ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary,73.32,90.63,1.07,Springfield,Missouri,US
+PANW,"Palo Alto Networks, Inc.",Technology,409.09,500.11,-0.17,Santa Clara,California,US
+PAYX,"Paychex, Inc.",Industrials,40.56,113.92,0.89,Penfield,New York,US
+PCAR,PACCAR Inc,Industrials,56.57,107.46,-0.07,Bellevue,Washington,US
+PDD,PDD Holdings,Consumer Discretionary,127.17,89.34,-0.88,Dublin,Ireland,non-US
+PEP,"PepsiCo, Inc.",Consumer Staples,192.61,141.34,-0.42,Purchase,New York,US
+PLTR,Palantir Technologies Inc.,Technology,496.99,206.82,-0.64,Aventura,Florida,US
+PYPL,"PayPal Holdings, Inc.",Financials,48.6,56.81,-0.63,San Jose,California,US
+QCOM,QUALCOMM Incorporated,Technology,175.56,164.41,-0.27,San Diego,California,US
+REGN,"Regeneron Pharmaceuticals, Inc.",Health Care,103.84,1040.0,-0.91,Tarrytown,New York,US
+RKLB,Rocket Lab,Industrials,32.44,54.21,-3.96,Long Beach,California,US
+ROP,"Roper Technologies, Inc.",Technology,44.97,454.75,0.58,Sarasota,Florida,US
+ROST,"Ross Stores, Inc.",Consumer Discretionary,62.86,196.77,1.56,Dublin,California,US
+SBUX,Starbucks Corporation,Consumer Discretionary,122.97,107.89,1.15,Seattle,Washington,US
+SHOP,Shopify,Technology,225.25,175.07,-2.73,Ottawa,Canada,non-US
+SNDK,Sandisk Corporation,Technology,12.84,87.7,0.27,Milpitas,California,US
+SNPS,"Synopsys, Inc.",Technology,80.57,420.43,-1.24,Sunnyvale,California,US
+SPCX,Space Exploration Technologies,Industrials,2094.38,154.47,-0.44,Starbase,Texas,US
+STX,Seagate Technology Holdings plc,Technology,137.92,606.51,0.91,Dublin,Ireland,non-US
+TER,"Teradyne, Inc.",Technology,35.65,228.06,3.5,North Reading,Massachusetts,US
+TMUS,"T-Mobile US, Inc.",Communication Services,183.69,171.25,-0.95,Bellevue,Washington,US
+TRI,Thomson Reuters,Industrials,44.24,102.2,0.01,Toronto,Canada,non-US
+TSLA,"Tesla, Inc.",Consumer Discretionary,1527.47,385.83,-1.95,Austin,Texas,US
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,39.31,210.2,-0.5,New York City,New York,US
+TXN,Texas Instruments Incorporated,Technology,269.59,295.19,0.51,Dallas,Texas,US
+VRTX,Vertex Pharmaceuticals Incorporated,Health Care,132.44,522.51,-0.55,Boston,Massachusetts,US
+WDAY,"Workday, Inc.",Technology,40.09,166.35,-0.41,Pleasanton,California,US
+WDC,Western Digital Corporation,Technology,134.19,358.47,-0.36,San Jose,California,US
+WMT,Walmart Inc.,Consumer Staples,986.41,124.33,-0.3,Bentonville,Arkansas,US
+XEL,Xcel Energy Inc.,Utilities,49.75,79.64,-0.72,Minneapolis,Minnesota,US
